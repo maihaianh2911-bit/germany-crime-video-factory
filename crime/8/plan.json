@@ -1,0 +1,2121 @@
+{
+ "duration": 97.72,
+ "lang": "de",
+ "title": "Der Juwelenraub von Dresden",
+ "aiTag": "KI-Illustration",
+ "timeline": {
+  "labels": [
+   "2017",
+   "2019",
+   "2020",
+   "2023",
+   "2024",
+   "HEUTE"
+  ],
+  "marks": [
+   0.863,
+   45.351,
+   55.646,
+   66.269,
+   75.131,
+   80.176
+  ],
+  "idx": [
+   1,
+   2,
+   0,
+   3,
+   4,
+   5
+  ]
+ },
+ "faces": {
+  "sub": "Source Sans 3 Variable",
+  "mono": "Courier Prime",
+  "serif": "Merriweather",
+  "hand": "Patrick Hand"
+ },
+ "bg": "crime/8/bg.jpg",
+ "scenes": [
+  {
+   "s": 0.0,
+   "e": 5.086,
+   "scene": 1,
+   "head": {
+    "kicker": "AKTE 2019",
+    "title": "Juwelenraub von Dresden",
+    "mode": "top",
+    "from": null,
+    "s": 0.0
+   },
+   "items": [
+    {
+     "type": "photo",
+     "src": "crime/8/img/dawn.jpg",
+     "w": 1920,
+     "h": 1440,
+     "box": [
+      0,
+      0,
+      1080,
+      1920
+     ],
+     "ai": false,
+     "rot": 0,
+     "credit": "Bambizoe from Dresden, Germany This image was orig / CC0",
+     "bleed": true,
+     "depth": "crime/8/img/dawn.depth.jpg",
+     "view": [
+      0.33906,
+      0.0,
+      0.76094,
+      1.0
+     ],
+     "drift": 0.1,
+     "label": "Residenzschloss, Morgen des 25.11.2019",
+     "rings": [],
+     "s": 0.0
+    },
+    {
+     "type": "photo",
+     "src": "crime/8/img/dawn2.jpg",
+     "w": 1920,
+     "h": 1440,
+     "box": [
+      0,
+      0,
+      1080,
+      1920
+     ],
+     "ai": false,
+     "rot": 0,
+     "credit": "Bambizoe from Dresden, Germany This image was orig / CC0",
+     "bleed": true,
+     "depth": "crime/8/img/dawn2.depth.jpg",
+     "view": [
+      0.28906,
+      0.0,
+      0.71094,
+      1.0
+     ],
+     "drift": 0.1,
+     "label": "Residenzschloss, 25.11.2019",
+     "rings": [],
+     "s": 2.87
+    },
+    {
+     "type": "tape",
+     "text": "Juwelen weg – in Minuten",
+     "color": "red",
+     "px": 67,
+     "x": 540,
+     "y": 1240,
+     "align": "center",
+     "rot": -2.06,
+     "s": 0.0
+    },
+    {
+     "type": "tape",
+     "text": "25.11.2019",
+     "color": "white",
+     "px": 54,
+     "x": 540,
+     "y": 1110,
+     "align": "center",
+     "rot": 1.78,
+     "s": 0.863
+    }
+   ],
+   "credit": "Foto: Bambizoe from Dresden, Germany This image was orig / CC0",
+   "edit": "hook"
+  },
+  {
+   "s": 5.086,
+   "e": 7.462,
+   "scene": 2,
+   "head": {
+    "kicker": "AKTE 2019",
+    "title": "Juwelenraub von Dresden",
+    "mode": "top",
+    "from": "top",
+    "s": 5.086
+   },
+   "items": [
+    {
+     "type": "photo",
+     "src": "crime/8/img/fog.jpg",
+     "w": 1920,
+     "h": 1440,
+     "box": [
+      0,
+      0,
+      1080,
+      1920
+     ],
+     "ai": false,
+     "rot": 0,
+     "credit": "Bambizoe from Dresden, Germany This image was orig / CC0",
+     "bleed": true,
+     "depth": "crime/8/img/fog.depth.jpg",
+     "view": [
+      0.28906,
+      0.0,
+      0.71094,
+      1.0
+     ],
+     "drift": 0.1,
+     "label": "Polizei am Schloss, 25.11.2019",
+     "rings": [],
+     "s": 5.086
+    },
+    {
+     "type": "tape",
+     "text": "DRESDNER ALTSTADT",
+     "color": "white",
+     "px": 50,
+     "x": 540,
+     "y": 470,
+     "align": "center",
+     "rot": -1,
+     "s": 5.247
+    },
+    {
+     "type": "tape",
+     "text": "Licht aus",
+     "color": "red",
+     "px": 74,
+     "x": 540,
+     "y": 1240,
+     "align": "center",
+     "rot": -1,
+     "s": 6.436
+    }
+   ],
+   "credit": "Foto: Bambizoe from Dresden, Germany This image was orig / CC0",
+   "edit": "place"
+  },
+  {
+   "s": 7.462,
+   "e": 12.116,
+   "scene": 3,
+   "head": {
+    "kicker": "AKTE 2019",
+    "title": "Juwelenraub von Dresden",
+    "mode": "top",
+    "from": "top",
+    "s": 7.462
+   },
+   "items": [
+    {
+     "type": "photo",
+     "src": "crime/8/img/room.jpg",
+     "w": 1116,
+     "h": 1600,
+     "box": [
+      197.5,
+      383.0,
+      245.1,
+      351.4
+     ],
+     "ai": false,
+     "rot": -2.36,
+     "credit": "Wolff, Paul (Herstellung) (Fotograf) / Public domain",
+     "view": [
+      0.01878,
+      0.0,
+      0.98122,
+      1.0
+     ],
+     "drift": 0.1,
+     "label": "Grünes Gewölbe",
+     "rings": [],
+     "s": 7.462
+    },
+    {
+     "type": "tape",
+     "text": "Minuten später",
+     "color": "yellow",
+     "px": 67,
+     "x": 181.5,
+     "y": 393.0,
+     "align": "left",
+     "rot": 3.36,
+     "s": 7.668
+    },
+    {
+     "type": "stat",
+     "x": 110,
+     "y": 794.4,
+     "rows": [
+      {
+       "n": "100",
+       "text": "Mio. Euro\nund mehr",
+       "s": 10.442,
+       "color": "yellow"
+      }
+     ],
+     "s": 7.462
+    }
+   ],
+   "credit": "Foto: Wolff, Paul (Herstellung) (Fotograf) / Public domain",
+   "edit": "number"
+  },
+  {
+   "s": 12.116,
+   "e": 15.543,
+   "scene": 4,
+   "head": {
+    "kicker": "AKTE 2019",
+    "title": "Juwelenraub von Dresden",
+    "mode": "top",
+    "from": "top",
+    "s": 12.116
+   },
+   "items": [
+    {
+     "type": "photo",
+     "src": "crime/8/img/schloss.jpg",
+     "w": 1920,
+     "h": 1514,
+     "box": [
+      191.9,
+      383.0,
+      696.2,
+      549.0
+     ],
+     "ai": false,
+     "rot": -0.83,
+     "credit": "X-Weinzar / CC BY-SA 2.5",
+     "view": [
+      0.0,
+      0.0056,
+      1.0,
+      0.9944
+     ],
+     "drift": 0.1,
+     "label": "Residenzschloss Dresden",
+     "rings": [],
+     "s": 12.116
+    },
+    {
+     "type": "tape",
+     "text": "spektakulärster Museumseinbruch",
+     "color": "red",
+     "px": 53,
+     "x": 540,
+     "y": 1060,
+     "align": "center",
+     "rot": -1,
+     "s": 12.706
+    }
+   ],
+   "credit": "Foto: X-Weinzar / CC BY-SA 2.5",
+   "edit": "place"
+  },
+  {
+   "s": 15.543,
+   "e": 19.984,
+   "scene": 5,
+   "head": {
+    "kicker": "AKTE 2019",
+    "title": "Juwelenraub von Dresden",
+    "mode": "top",
+    "from": "top",
+    "s": 15.543
+   },
+   "items": [
+    {
+     "type": "photo",
+     "src": "crime/8/img/jroom.jpg",
+     "w": 1400,
+     "h": 1161,
+     "box": [
+      140.0,
+      534.4,
+      800,
+      663.4
+     ],
+     "ai": false,
+     "rot": -1.66,
+     "credit": "Unknown authorUnknown author / Public domain",
+     "view": [
+      0.0,
+      0.00376,
+      1.0,
+      0.99624
+     ],
+     "drift": 0,
+     "label": "Juwelenzimmer, Grünes Gewölbe",
+     "zoom": {
+      "to": [
+       0.14735,
+       0.2,
+       0.85265,
+       0.9
+      ],
+      "s": 18.293,
+      "e": 19.693
+     },
+     "rings": [],
+     "s": 15.543
+    },
+    {
+     "type": "tape",
+     "text": "GRÜNES GEWÖLBE",
+     "color": "white",
+     "px": 67,
+     "x": 540.0,
+     "y": 542.4,
+     "align": "center",
+     "rot": -1,
+     "s": 15.745
+    },
+    {
+     "type": "tape",
+     "text": "Schatzkammer Europas",
+     "color": "yellow",
+     "px": 67,
+     "x": 540,
+     "y": 1340,
+     "align": "center",
+     "rot": -0.61,
+     "s": 18.293
+    }
+   ],
+   "credit": "Foto: Unknown authorUnknown author / Public domain",
+   "edit": "detail"
+  },
+  {
+   "s": 19.984,
+   "e": 24.596,
+   "scene": 6,
+   "head": {
+    "kicker": "AKTE 2019",
+    "title": "Juwelenraub von Dresden",
+    "mode": "top",
+    "from": "top",
+    "s": 19.984
+   },
+   "items": [
+    {
+     "type": "photo",
+     "src": "crime/8/img/cabinet.jpg",
+     "w": 1920,
+     "h": 1440,
+     "box": [
+      174.0,
+      383.0,
+      732.0,
+      549.0
+     ],
+     "ai": false,
+     "rot": -2.32,
+     "credit": "Meirion / CC BY-SA 2.0",
+     "view": [
+      0.0,
+      0.00663,
+      1.0,
+      0.99337
+     ],
+     "drift": 0.1,
+     "label": "Stromverteiler (Symbolbild)",
+     "rings": [],
+     "s": 19.984
+    },
+    {
+     "type": "tape",
+     "text": "Stromverteiler angezündet",
+     "color": "red",
+     "px": 62,
+     "x": 540,
+     "y": 1070,
+     "align": "center",
+     "rot": -1,
+     "s": 20.93
+    },
+    {
+     "type": "tape",
+     "text": "Laternen aus",
+     "color": "yellow",
+     "px": 67,
+     "x": 540,
+     "y": 1185,
+     "align": "center",
+     "rot": -1.45,
+     "s": 22.767
+    }
+   ],
+   "credit": "Foto: Meirion / CC BY-SA 2.0",
+   "edit": "place"
+  },
+  {
+   "s": 24.596,
+   "e": 29.293,
+   "scene": 7,
+   "head": {
+    "kicker": "AKTE 2019",
+    "title": "Juwelenraub von Dresden",
+    "mode": "top",
+    "from": "top",
+    "s": 24.596
+   },
+   "items": [
+    {
+     "type": "photo",
+     "src": "crime/8/img/bars.jpg",
+     "w": 1920,
+     "h": 1542,
+     "box": [
+      181.1,
+      404.9,
+      717.8,
+      922.3
+     ],
+     "ai": false,
+     "rot": -1.13,
+     "credit": "Jörg Blobelt / CC BY-SA 4.0",
+     "view": [
+      0.25,
+      0.14643,
+      0.75,
+      0.95357
+     ],
+     "drift": 0.1,
+     "label": "Vergitterte Fenster, Grünes Gewölbe",
+     "rings": [
+      {
+       "s": 27.026,
+       "box": [
+        0.38,
+        0.3,
+        0.62,
+        0.85
+       ],
+       "shape": "ellipse",
+       "color": "yellow"
+      }
+     ],
+     "s": 24.596
+    },
+    {
+     "type": "tape",
+     "text": "Gitter durchtrennt",
+     "color": "red",
+     "px": 62,
+     "x": 380,
+     "y": 420,
+     "align": "center",
+     "rot": -1,
+     "s": 27.026
+    }
+   ],
+   "credit": "Foto: Jörg Blobelt / CC BY-SA 4.0",
+   "edit": "detail"
+  },
+  {
+   "s": 29.293,
+   "e": 33.486,
+   "scene": 8,
+   "head": {
+    "kicker": "AKTE 2019",
+    "title": "Juwelenraub von Dresden",
+    "mode": "top",
+    "from": "top",
+    "s": 29.293
+   },
+   "items": [
+    {
+     "type": "photo",
+     "src": "crime/8/img/axe.jpg",
+     "w": 1400,
+     "h": 1087,
+     "box": [
+      30.0,
+      520.2,
+      580,
+      450.3
+     ],
+     "ai": false,
+     "rot": -2.39,
+     "credit": "Der Vollstrecker / CC BY-SA 2.0",
+     "view": [
+      0.0,
+      0.00734,
+      1.0,
+      0.99266
+     ],
+     "drift": 0.1,
+     "label": "Axt (Symbolbild)",
+     "rings": [],
+     "s": 29.293
+    },
+    {
+     "type": "photo",
+     "src": "crime/8/img/vitrine.jpg",
+     "w": 1270,
+     "h": 1400,
+     "box": [
+      485.0,
+      777.0,
+      560,
+      617.3
+     ],
+     "ai": false,
+     "rot": 2.39,
+     "credit": "National Museum of World Cultures Foundation / CC0",
+     "view": [
+      0.00241,
+      0.0,
+      0.99759,
+      1.0
+     ],
+     "drift": 0.1,
+     "label": "Vitrine (Symbolbild)",
+     "rings": [],
+     "s": 30.823
+    },
+    {
+     "type": "tape",
+     "text": "Axt",
+     "color": "white",
+     "px": 67,
+     "x": 765.0,
+     "y": 716.7,
+     "align": "center",
+     "rot": -1.5,
+     "s": 29.683
+    },
+    {
+     "type": "tape",
+     "text": "Glas gibt nach",
+     "color": "red",
+     "px": 62,
+     "x": 469.0,
+     "y": 787.0,
+     "align": "left",
+     "rot": 0.78,
+     "s": 32.123
+    }
+   ],
+   "credit": "Foto: Der Vollstrecker / CC BY-SA 2.0 · National Museum of World Cultures Foundation / CC0",
+   "edit": "pair"
+  },
+  {
+   "s": 33.486,
+   "e": 38.024,
+   "scene": 9,
+   "head": {
+    "kicker": "AKTE 2019",
+    "title": "Juwelenraub von Dresden",
+    "mode": "top",
+    "from": "top",
+    "s": 33.486
+   },
+   "items": [
+    {
+     "type": "tape",
+     "text": "KAMERA LÄUFT",
+     "color": "white",
+     "px": 66,
+     "x": 540.0,
+     "y": 921.0,
+     "align": "center",
+     "rot": -0.58,
+     "s": 33.69
+    },
+    {
+     "type": "tape",
+     "text": "nach Minuten wieder draußen",
+     "color": "red",
+     "px": 60,
+     "x": 540,
+     "y": 1010,
+     "align": "center",
+     "rot": 1.91,
+     "s": 35.876
+    }
+   ],
+   "credit": "",
+   "edit": "statement"
+  },
+  {
+   "s": 38.024,
+   "e": 41.878,
+   "scene": 10,
+   "head": {
+    "kicker": "AKTE 2019",
+    "title": "Juwelenraub von Dresden",
+    "mode": "top",
+    "from": "top",
+    "s": 38.024
+   },
+   "items": [
+    {
+     "type": "photo",
+     "src": "crime/8/img/garage.jpg",
+     "w": 1400,
+     "h": 1400,
+     "box": [
+      265.5,
+      383.0,
+      549.0,
+      549.0
+     ],
+     "ai": false,
+     "rot": -1.44,
+     "credit": "David Barrie / CC BY 2.0",
+     "view": [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+     ],
+     "drift": 0.1,
+     "label": "Tiefgarage (Symbolbild)",
+     "rings": [],
+     "s": 38.024
+    },
+    {
+     "type": "tape",
+     "text": "TIEFGARAGE",
+     "color": "white",
+     "px": 67,
+     "x": 540.0,
+     "y": 391.0,
+     "align": "center",
+     "rot": -1,
+     "s": 38.214
+    },
+    {
+     "type": "tape",
+     "text": "Fluchtauto angezündet",
+     "color": "red",
+     "px": 62,
+     "x": 285.5,
+     "y": 1000.2,
+     "align": "left",
+     "rot": -1,
+     "s": 39.974
+    }
+   ],
+   "credit": "Foto: David Barrie / CC BY 2.0",
+   "edit": "place"
+  },
+  {
+   "s": 41.878,
+   "e": 45.141,
+   "scene": 11,
+   "head": {
+    "kicker": "AKTE 2019",
+    "title": "Juwelenraub von Dresden",
+    "mode": "top",
+    "from": "top",
+    "s": 41.878
+   },
+   "items": [
+    {
+     "type": "photo",
+     "src": "crime/8/img/brooch.jpg",
+     "w": 1500,
+     "h": 2000,
+     "box": [
+      194.1,
+      404.9,
+      691.7,
+      922.3
+     ],
+     "ai": false,
+     "rot": -1.45,
+     "credit": "Thomas Quine / CC BY 2.0",
+     "view": [
+      0.00524,
+      0.0,
+      0.99476,
+      1.0
+     ],
+     "drift": 0,
+     "label": "Schmuck (Symbolbild)",
+     "zoom": {
+      "to": [
+       0.2,
+       0.19682,
+       0.8,
+       0.80318
+      ],
+      "s": 44.128,
+      "e": 45.328
+     },
+     "rings": [],
+     "s": 41.878
+    },
+    {
+     "type": "tape",
+     "text": "Symbolbild",
+     "color": "white",
+     "px": 67,
+     "x": 540.0,
+     "y": 412.9,
+     "align": "center",
+     "rot": -1,
+     "s": 42.057
+    },
+    {
+     "type": "tape",
+     "text": "Tausende Diamanten",
+     "color": "red",
+     "px": 62,
+     "x": 214.1,
+     "y": 1395.4,
+     "align": "left",
+     "rot": -1,
+     "s": 44.128
+    }
+   ],
+   "credit": "Foto: Thomas Quine / CC BY 2.0",
+   "edit": "detail"
+  },
+  {
+   "s": 45.141,
+   "e": 48.465,
+   "scene": 12,
+   "head": {
+    "kicker": "AKTE 2019",
+    "title": "Juwelenraub von Dresden",
+    "mode": "top",
+    "from": "top",
+    "s": 45.141
+   },
+   "items": [
+    {
+     "type": "photo",
+     "src": "crime/8/img/map.jpg",
+     "w": 1688,
+     "h": 2000,
+     "box": [
+      282.6,
+      383.0,
+      514.8,
+      549.0
+     ],
+     "ai": false,
+     "rot": -1.6,
+     "credit": "NordNordWest / CC BY-SA 3.0 de",
+     "view": [
+      0.5,
+      0.14918,
+      1.0,
+      0.60082
+     ],
+     "drift": 0,
+     "label": "Berlin",
+     "rings": [
+      {
+       "s": 47.671,
+       "box": [
+        0.78,
+        0.317,
+        0.8,
+        0.337
+       ],
+       "shape": "pin",
+       "color": "yellow"
+      }
+     ],
+     "s": 45.141
+    },
+    {
+     "type": "card",
+     "style": "paper",
+     "box": [
+      100.0,
+      953.9,
+      880,
+      505.1
+     ],
+     "rot": 0.58,
+     "head": "EIN JAHR SPÄTER",
+     "rows": [
+      {
+       "l": "Berlin",
+       "r": "Durchsuchungen",
+       "s": 47.671,
+       "color": ""
+      }
+     ],
+     "tab": "",
+     "corner": "",
+     "note": null,
+     "stamp": null,
+     "s": 45.141
+    }
+   ],
+   "credit": "Foto: NordNordWest / CC BY-SA 3.0 de",
+   "edit": "timeline"
+  },
+  {
+   "s": 48.465,
+   "e": 52.079,
+   "scene": 13,
+   "head": {
+    "kicker": "AKTE 2019",
+    "title": "Juwelenraub von Dresden",
+    "mode": "top",
+    "from": "top",
+    "s": 48.465
+   },
+   "items": [
+    {
+     "type": "tape",
+     "text": "FESTNAHMEN",
+     "color": "white",
+     "px": 66,
+     "x": 540.0,
+     "y": 921.0,
+     "align": "center",
+     "rot": -2.72,
+     "s": 48.651
+    },
+    {
+     "type": "tape",
+     "text": "Berliner Großfamilie",
+     "color": "red",
+     "px": 62,
+     "x": 540,
+     "y": 1010,
+     "align": "center",
+     "rot": 1.07,
+     "s": 50.915
+    }
+   ],
+   "credit": "",
+   "edit": "statement"
+  },
+  {
+   "s": 52.079,
+   "e": 55.576,
+   "scene": 14,
+   "head": {
+    "kicker": "AKTE 2019",
+    "title": "Juwelenraub von Dresden",
+    "mode": "top",
+    "from": "top",
+    "s": 52.079
+   },
+   "items": [
+    {
+     "type": "photo",
+     "src": "crime/8/img/bodeN.jpg",
+     "w": 1920,
+     "h": 1440,
+     "box": [
+      174.0,
+      383.0,
+      732.0,
+      549.0
+     ],
+     "ai": false,
+     "rot": -1.24,
+     "credit": "Camrybrown / CC BY-SA 4.0",
+     "view": [
+      0.0,
+      0.00663,
+      1.0,
+      0.99337
+     ],
+     "drift": 0.1,
+     "label": "Bode-Museum, Berlin",
+     "rings": [],
+     "s": 52.079
+    },
+    {
+     "type": "tape",
+     "text": "schon ein anderer Coup",
+     "color": "red",
+     "px": 62,
+     "x": 194.0,
+     "y": 1000.2,
+     "align": "left",
+     "rot": -1,
+     "s": 53.929
+    }
+   ],
+   "credit": "Foto: Camrybrown / CC BY-SA 4.0",
+   "edit": "place"
+  },
+  {
+   "s": 55.576,
+   "e": 61.391,
+   "scene": 15,
+   "head": {
+    "kicker": "AKTE 2019",
+    "title": "Juwelenraub von Dresden",
+    "mode": "top",
+    "from": "top",
+    "s": 55.576
+   },
+   "items": [
+    {
+     "type": "photo",
+     "src": "crime/8/img/bode2.jpg",
+     "w": 1920,
+     "h": 1297,
+     "box": [
+      85.0,
+      399.9,
+      470,
+      317.5
+     ],
+     "ai": false,
+     "rot": -1.11,
+     "credit": "Thomas Wolf, www.foto-tw.de / CC BY-SA 3.0",
+     "view": [
+      0.0,
+      0.01521,
+      1.0,
+      0.98479
+     ],
+     "drift": 0.1,
+     "label": "Bode-Museum, Berlin",
+     "rings": [],
+     "s": 55.576
+    },
+    {
+     "type": "tape",
+     "text": "BODE-MUSEUM 2017",
+     "color": "white",
+     "px": 67,
+     "x": 69.0,
+     "y": 409.9,
+     "align": "left",
+     "rot": 2.83,
+     "s": 55.646
+    },
+    {
+     "type": "stat",
+     "x": 110,
+     "y": 777.4,
+     "rows": [
+      {
+       "n": "100 kg",
+       "text": "Goldmünze",
+       "s": 58.856,
+       "color": "yellow"
+      }
+     ],
+     "s": 55.576
+    }
+   ],
+   "credit": "Foto: Thomas Wolf, www.foto-tw.de / CC BY-SA 3.0",
+   "edit": "number"
+  },
+  {
+   "s": 61.391,
+   "e": 66.059,
+   "scene": 16,
+   "head": {
+    "kicker": "AKTE 2019",
+    "title": "Juwelenraub von Dresden",
+    "mode": "top",
+    "from": "top",
+    "s": 61.391
+   },
+   "items": [
+    {
+     "type": "card",
+     "style": "folder",
+     "box": [
+      90.0,
+      441.0,
+      900,
+      960
+     ],
+     "rot": -0.43,
+     "head": "",
+     "rows": [],
+     "tab": "PROZESS · DRESDEN",
+     "corner": "LANDGERICHT",
+     "note": null,
+     "stamp": null,
+     "s": 61.391
+    },
+    {
+     "type": "photo",
+     "src": "crime/8/img/court.jpg",
+     "w": 1920,
+     "h": 739,
+     "box": [
+      165.0,
+      645.5,
+      750,
+      416.7
+     ],
+     "ai": false,
+     "rot": 2.37,
+     "credit": "DCB, Wikimedia Commons / CC BY-SA 3.0",
+     "view": [
+      0.14253,
+      0.0,
+      0.85747,
+      1.0
+     ],
+     "drift": 0.1,
+     "label": "Landgericht Dresden",
+     "rings": [],
+     "s": 61.641
+    },
+    {
+     "type": "tape",
+     "text": "Absprache",
+     "color": "yellow",
+     "px": 67,
+     "x": 931.0,
+     "y": 655.5,
+     "align": "right",
+     "rot": -0.99,
+     "s": 62.741
+    },
+    {
+     "type": "tape",
+     "text": "Beute zurück",
+     "color": "red",
+     "px": 62,
+     "x": 185.0,
+     "y": 1130.4,
+     "align": "left",
+     "rot": 3.49,
+     "s": 64.961
+    }
+   ],
+   "credit": "Foto: DCB, Wikimedia Commons / CC BY-SA 3.0",
+   "edit": "where"
+  },
+  {
+   "s": 66.059,
+   "e": 75.061,
+   "scene": 17,
+   "head": {
+    "kicker": "AKTE 2019",
+    "title": "Juwelenraub von Dresden",
+    "mode": "top",
+    "from": "top",
+    "s": 66.059
+   },
+   "items": [
+    {
+     "type": "card",
+     "style": "paper",
+     "box": [
+      110.0,
+      662.0,
+      860,
+      518
+     ],
+     "rot": -0.89,
+     "head": "URTEIL · MAI 2023",
+     "rows": [
+      {
+       "l": "5 Angeklagte",
+       "r": "verurteilt",
+       "s": 68.069,
+       "color": ""
+      },
+      {
+       "l": "Haft",
+       "r": "4 bis gut 6 Jahre",
+       "s": 70.489,
+       "color": ""
+      },
+      {
+       "l": "1 Mann",
+       "r": "freigesprochen",
+       "s": 73.791,
+       "color": "red"
+      }
+     ],
+     "tab": "",
+     "corner": "",
+     "note": null,
+     "stamp": null,
+     "s": 66.059
+    }
+   ],
+   "credit": "",
+   "edit": "who"
+  },
+  {
+   "s": 75.061,
+   "e": 79.166,
+   "scene": 18,
+   "head": {
+    "kicker": "AKTE 2019",
+    "title": "Juwelenraub von Dresden",
+    "mode": "top",
+    "from": "top",
+    "s": 75.061
+   },
+   "items": [
+    {
+     "type": "photo",
+     "src": "crime/8/img/bgh.jpg",
+     "w": 1920,
+     "h": 1280,
+     "box": [
+      140.0,
+      599.4,
+      800,
+      533.3
+     ],
+     "ai": false,
+     "rot": -2.19,
+     "credit": "Gerd Eichmann / CC BY-SA 4.0",
+     "view": [
+      0.0,
+      0.0091,
+      1.0,
+      0.9909
+     ],
+     "drift": 0,
+     "label": "Bundesgerichtshof, Karlsruhe",
+     "zoom": {
+      "to": [
+       0.14351,
+       0.0,
+       0.85649,
+       0.7
+      ],
+      "s": 77.371,
+      "e": 78.571
+     },
+     "rings": [],
+     "s": 75.061
+    },
+    {
+     "type": "tape",
+     "text": "2024",
+     "color": "white",
+     "px": 67,
+     "x": 540.0,
+     "y": 607.4,
+     "align": "center",
+     "rot": -1,
+     "s": 75.131
+    },
+    {
+     "type": "tape",
+     "text": "Urteil bestätigt",
+     "color": "red",
+     "px": 62,
+     "x": 160.0,
+     "y": 1200.9,
+     "align": "left",
+     "rot": -1,
+     "s": 76.171
+    }
+   ],
+   "credit": "Foto: Gerd Eichmann / CC BY-SA 4.0",
+   "edit": "detail"
+  },
+  {
+   "s": 79.166,
+   "e": 82.66,
+   "scene": 19,
+   "head": {
+    "kicker": "AKTE 2019",
+    "title": "Juwelenraub von Dresden",
+    "mode": "top",
+    "from": "top",
+    "s": 79.166
+   },
+   "items": [
+    {
+     "type": "photo",
+     "src": "crime/8/img/treasure.jpg",
+     "w": 1400,
+     "h": 927,
+     "box": [
+      150.0,
+      399.2,
+      780,
+      516.5
+     ],
+     "ai": false,
+     "rot": -0.92,
+     "credit": "Rüdiger Stehn / CC BY-SA 2.0",
+     "view": [
+      0.0,
+      0.00947,
+      1.0,
+      0.99053
+     ],
+     "drift": 0.1,
+     "label": "Grünes Gewölbe",
+     "rings": [],
+     "s": 79.166
+    },
+    {
+     "type": "tape",
+     "text": "wieder zu sehen",
+     "color": "yellow",
+     "px": 67,
+     "x": 134.0,
+     "y": 409.2,
+     "align": "left",
+     "rot": 3.44,
+     "s": 80.416
+    }
+   ],
+   "credit": "Foto: Rüdiger Stehn / CC BY-SA 2.0",
+   "edit": "place"
+  },
+  {
+   "s": 82.66,
+   "e": 86.678,
+   "scene": 20,
+   "head": {
+    "kicker": "AKTE 2019",
+    "title": "Juwelenraub von Dresden",
+    "mode": "top",
+    "from": "top",
+    "s": 82.66
+   },
+   "items": [
+    {
+     "type": "tape",
+     "text": "ABER",
+     "color": "white",
+     "px": 80,
+     "x": 540.0,
+     "y": 921.0,
+     "align": "center",
+     "rot": -0.87,
+     "s": 82.853
+    },
+    {
+     "type": "tape",
+     "text": "die wertvollsten fehlen",
+     "color": "red",
+     "px": 70,
+     "x": 540,
+     "y": 1010,
+     "align": "center",
+     "rot": 1.83,
+     "s": 83.91
+    }
+   ],
+   "hush": true,
+   "credit": "",
+   "edit": "statement"
+  },
+  {
+   "s": 86.678,
+   "e": 90.356,
+   "scene": 21,
+   "head": {
+    "kicker": "AKTE 2019",
+    "title": "Juwelenraub von Dresden",
+    "mode": "top",
+    "from": "top",
+    "s": 86.678
+   },
+   "items": [
+    {
+     "type": "photo",
+     "src": "crime/8/img/room2.jpg",
+     "w": 1161,
+     "h": 1600,
+     "box": [
+      340.8,
+      383.0,
+      398.4,
+      549.0
+     ],
+     "ai": false,
+     "rot": -1.79,
+     "credit": "Wolff, Paul (Herstellung) (Fotograf) / Public domain",
+     "view": [
+      0.01012,
+      0.0,
+      0.98988,
+      1.0
+     ],
+     "drift": 0.1,
+     "label": "Juwelenzimmer, Dresden",
+     "rings": [],
+     "s": 86.678
+    },
+    {
+     "type": "tape",
+     "text": "Schulterzier",
+     "color": "white",
+     "px": 67,
+     "x": 540.0,
+     "y": 391.0,
+     "align": "center",
+     "rot": -1,
+     "s": 87.431
+    },
+    {
+     "type": "tape",
+     "text": "„Sächsischer Weißer“",
+     "color": "red",
+     "px": 62,
+     "x": 540,
+     "y": 1060,
+     "align": "center",
+     "rot": -1,
+     "s": 89.009
+    }
+   ],
+   "credit": "Foto: Wolff, Paul (Herstellung) (Fotograf) / Public domain",
+   "edit": "place"
+  },
+  {
+   "s": 90.356,
+   "e": 93.537,
+   "scene": 22,
+   "head": {
+    "kicker": "AKTE 2019",
+    "title": "Juwelenraub von Dresden",
+    "mode": "top",
+    "from": "top",
+    "s": 90.356
+   },
+   "items": [
+    {
+     "type": "photo",
+     "src": "crime/8/img/night2.jpg",
+     "w": 1303,
+     "h": 2000,
+     "box": [
+      239.6,
+      404.9,
+      600.9,
+      922.3
+     ],
+     "ai": false,
+     "rot": -1.63,
+     "credit": "Pudelek (Marcin Szala) / CC BY-SA 3.0",
+     "view": [
+      0.00836,
+      0.0,
+      0.99164,
+      1.0
+     ],
+     "drift": 0.1,
+     "label": "Residenzschloss Dresden",
+     "rings": [],
+     "s": 90.356
+    },
+    {
+     "type": "tape",
+     "text": "Wo sind sie?",
+     "color": "red",
+     "px": 62,
+     "x": 540.0,
+     "y": 1395.4,
+     "align": "center",
+     "rot": 0.99,
+     "s": 90.533
+    },
+    {
+     "type": "tape",
+     "text": "zerlegt? verkauft? versteckt?",
+     "color": "yellow",
+     "px": 66,
+     "x": 223.6,
+     "y": 414.9,
+     "align": "left",
+     "rot": -2.16,
+     "s": 91.235
+    }
+   ],
+   "credit": "Foto: Pudelek (Marcin Szala) / CC BY-SA 3.0",
+   "edit": "question"
+  },
+  {
+   "s": 93.537,
+   "e": 97.72,
+   "scene": 23,
+   "head": {
+    "kicker": "AKTE 2019",
+    "title": "Juwelenraub von Dresden",
+    "mode": "top",
+    "from": "top",
+    "s": 93.537
+   },
+   "items": [
+    {
+     "type": "photo",
+     "src": "crime/8/img/dawn.jpg",
+     "w": 1920,
+     "h": 1440,
+     "box": [
+      80.0,
+      386.4,
+      430,
+      322.5
+     ],
+     "ai": false,
+     "rot": -1.54,
+     "credit": "Bambizoe from Dresden, Germany This image was orig / CC0",
+     "view": [
+      0.0,
+      0.01161,
+      1.0,
+      0.98839
+     ],
+     "drift": 0.1,
+     "rings": [],
+     "s": 93.537
+    },
+    {
+     "type": "photo",
+     "src": "crime/8/img/treasure.jpg",
+     "w": 1400,
+     "h": 927,
+     "box": [
+      570.0,
+      438.3,
+      430,
+      284.7
+     ],
+     "ai": false,
+     "rot": 1.61,
+     "credit": "Rüdiger Stehn / CC BY-SA 2.0",
+     "view": [
+      0.0,
+      0.01781,
+      1.0,
+      0.98219
+     ],
+     "drift": 0.1,
+     "rings": [],
+     "s": 93.537
+    },
+    {
+     "type": "photo",
+     "src": "crime/8/img/bode2.jpg",
+     "w": 1920,
+     "h": 1297,
+     "box": [
+      85.0,
+      775.8,
+      430,
+      290.5
+     ],
+     "ai": false,
+     "rot": -1.44,
+     "credit": "Thomas Wolf, www.foto-tw.de / CC BY-SA 3.0",
+     "view": [
+      0.0,
+      0.01668,
+      1.0,
+      0.98332
+     ],
+     "drift": 0.1,
+     "rings": [],
+     "s": 93.537
+    },
+    {
+     "type": "photo",
+     "src": "crime/8/img/court.jpg",
+     "w": 1920,
+     "h": 739,
+     "box": [
+      565.0,
+      834.5,
+      430,
+      238.9
+     ],
+     "ai": false,
+     "rot": 1.56,
+     "credit": "DCB, Wikimedia Commons / CC BY-SA 3.0",
+     "view": [
+      0.13317,
+      0.0,
+      0.86683,
+      1.0
+     ],
+     "drift": 0.1,
+     "rings": [],
+     "s": 93.537
+    },
+    {
+     "type": "card",
+     "style": "paper",
+     "box": [
+      180.0,
+      1080.0,
+      720,
+      370
+     ],
+     "rot": 0.76,
+     "head": "DIE FRAGE",
+     "rows": [
+      {
+       "l": "Juwelen:",
+       "r": "???",
+       "s": 93.671,
+       "color": ""
+      }
+     ],
+     "tab": "",
+     "corner": "",
+     "note": null,
+     "stamp": null,
+     "s": 93.537
+    },
+    {
+     "type": "tape",
+     "text": "Schreib es in die Kommentare.",
+     "color": "yellow",
+     "px": 66,
+     "x": 540.0,
+     "y": 1020.6,
+     "align": "center",
+     "rot": -0.9,
+     "s": 93.942
+    },
+    {
+     "type": "string",
+     "a": [
+      295.0,
+      412.4
+     ],
+     "b": [
+      785.0,
+      464.3
+     ],
+     "s": 93.537
+    },
+    {
+     "type": "string",
+     "a": [
+      295.0,
+      412.4
+     ],
+     "b": [
+      300.0,
+      801.8
+     ],
+     "s": 93.537
+    },
+    {
+     "type": "string",
+     "a": [
+      300.0,
+      801.8
+     ],
+     "b": [
+      780.0,
+      858.4
+     ],
+     "s": 93.537
+    }
+   ],
+   "credit": "Foto: Bambizoe from Dresden, Germany This image was orig / CC0 · Rüdiger Stehn / CC BY-SA 2.0 · Thomas Wolf, www.foto-tw.de / CC BY-SA 3.0 · DCB, Wikimedia Commons / CC BY-SA 3.0",
+   "edit": "ending"
+  }
+ ],
+ "subs": [
+  {
+   "s": 0.22,
+   "e": 2.84,
+   "text": "Dresden, 25. November 2019,",
+   "line": 1
+  },
+  {
+   "s": 2.84,
+   "e": 5.126,
+   "text": "kurz vor fünf Uhr morgens.",
+   "line": 1
+  },
+  {
+   "s": 5.126,
+   "e": 5.666,
+   "text": "In der Altstadt",
+   "line": 2
+  },
+  {
+   "s": 5.666,
+   "e": 7.502,
+   "text": "geht plötzlich das Licht aus.",
+   "line": 2
+  },
+  {
+   "s": 7.502,
+   "e": 8.884,
+   "text": "Minuten später fehlen im Grünen",
+   "line": 3
+  },
+  {
+   "s": 8.884,
+   "e": 9.955,
+   "text": "Gewölbe Juwelen im Wert",
+   "line": 3
+  },
+  {
+   "s": 9.955,
+   "e": 12.156,
+   "text": "von über hundert Millionen Euro.",
+   "line": 3
+  },
+  {
+   "s": 12.156,
+   "e": 13.636,
+   "text": "Das ist einer der spektakulärsten",
+   "line": 4
+  },
+  {
+   "s": 13.636,
+   "e": 15.583,
+   "text": "Museumseinbrüche Deutschlands.",
+   "line": 4
+  },
+  {
+   "s": 15.583,
+   "e": 17.383,
+   "text": "Das Grüne Gewölbe im Residenzschloss",
+   "line": 5
+  },
+  {
+   "s": 17.383,
+   "e": 18.263,
+   "text": "ist eine der großen",
+   "line": 5
+  },
+  {
+   "s": 18.263,
+   "e": 20.024,
+   "text": "Schatzkammern Europas.",
+   "line": 5
+  },
+  {
+   "s": 20.024,
+   "e": 20.69,
+   "text": "Die Täter hatten",
+   "line": 6
+  },
+  {
+   "s": 20.69,
+   "e": 22.581,
+   "text": "einen Stromverteiler angezündet.",
+   "line": 6
+  },
+  {
+   "s": 22.581,
+   "e": 24.636,
+   "text": "Die Straßenlaternen gingen aus.",
+   "line": 6
+  },
+  {
+   "s": 24.636,
+   "e": 25.576,
+   "text": "Dann stiegen sie durch",
+   "line": 7
+  },
+  {
+   "s": 25.576,
+   "e": 27.536,
+   "text": "ein Fenster ein. Das Gitter davor",
+   "line": 7
+  },
+  {
+   "s": 27.536,
+   "e": 29.333,
+   "text": "war vorher durchtrennt worden.",
+   "line": 7
+  },
+  {
+   "s": 29.333,
+   "e": 30.673,
+   "text": "Mit einer Axt schlugen sie auf",
+   "line": 8
+  },
+  {
+   "s": 30.673,
+   "e": 31.813,
+   "text": "eine Vitrine ein,",
+   "line": 8
+  },
+  {
+   "s": 31.813,
+   "e": 33.526,
+   "text": "bis das Sicherheitsglas nachgab.",
+   "line": 8
+  },
+  {
+   "s": 33.526,
+   "e": 35.066,
+   "text": "Eine Kamera filmte alles.",
+   "line": 9
+  },
+  {
+   "s": 35.066,
+   "e": 36.585,
+   "text": "Doch nach wenigen Minuten waren",
+   "line": 9
+  },
+  {
+   "s": 36.585,
+   "e": 38.064,
+   "text": "die Täter wieder draußen.",
+   "line": 9
+  },
+  {
+   "s": 38.064,
+   "e": 39.044,
+   "text": "In einer Tiefgarage",
+   "line": 10
+  },
+  {
+   "s": 39.044,
+   "e": 40.424,
+   "text": "zündeten sie ihr Fluchtauto",
+   "line": 10
+  },
+  {
+   "s": 40.424,
+   "e": 41.918,
+   "text": "an und verschwanden.",
+   "line": 10
+  },
+  {
+   "s": 41.918,
+   "e": 43.498,
+   "text": "Gestohlen wurden Schmuckstücke",
+   "line": 11
+  },
+  {
+   "s": 43.498,
+   "e": 45.181,
+   "text": "mit Tausenden Diamanten.",
+   "line": 11
+  },
+  {
+   "s": 45.181,
+   "e": 46.501,
+   "text": "Ein Jahr später durchsuchte",
+   "line": 12
+  },
+  {
+   "s": 46.501,
+   "e": 48.505,
+   "text": "die Polizei Wohnungen in Berlin.",
+   "line": 12
+  },
+  {
+   "s": 48.505,
+   "e": 50.105,
+   "text": "Festgenommen wurden junge Männer",
+   "line": 13
+  },
+  {
+   "s": 50.105,
+   "e": 52.119,
+   "text": "aus einer Berliner Großfamilie.",
+   "line": 13
+  },
+  {
+   "s": 52.119,
+   "e": 53.479,
+   "text": "Einer von ihnen war schon an",
+   "line": 14
+  },
+  {
+   "s": 53.479,
+   "e": 55.616,
+   "text": "einem anderen Coup beteiligt gewesen.",
+   "line": 14
+  },
+  {
+   "s": 55.616,
+   "e": 57.767,
+   "text": "2017 war aus dem Berliner",
+   "line": 15
+  },
+  {
+   "s": 57.767,
+   "e": 59.499,
+   "text": "Bode-Museum eine 100 Kilo",
+   "line": 15
+  },
+  {
+   "s": 59.499,
+   "e": 61.431,
+   "text": "schwere Goldmünze verschwunden.",
+   "line": 15
+  },
+  {
+   "s": 61.431,
+   "e": 63.671,
+   "text": "Im Prozess kam es zu einer Absprache:",
+   "line": 16
+  },
+  {
+   "s": 63.671,
+   "e": 64.291,
+   "text": "Ein großer Teil",
+   "line": 16
+  },
+  {
+   "s": 64.291,
+   "e": 66.099,
+   "text": "der Beute wurde zurückgegeben.",
+   "line": 16
+  },
+  {
+   "s": 66.099,
+   "e": 68.599,
+   "text": "Im Mai 2023 wurden fünf Männer",
+   "line": 17
+  },
+  {
+   "s": 68.599,
+   "e": 70.259,
+   "text": "verurteilt, zu Haftstrafen",
+   "line": 17
+  },
+  {
+   "s": 70.259,
+   "e": 72.361,
+   "text": "zwischen vier und gut sechs Jahren.",
+   "line": 17
+  },
+  {
+   "s": 72.361,
+   "e": 73.761,
+   "text": "Ein sechster Angeklagter wurde",
+   "line": 18
+  },
+  {
+   "s": 73.761,
+   "e": 75.101,
+   "text": "freigesprochen.",
+   "line": 18
+  },
+  {
+   "s": 75.101,
+   "e": 77.341,
+   "text": "2024 bestätigte der",
+   "line": 19
+  },
+  {
+   "s": 77.341,
+   "e": 79.206,
+   "text": "Bundesgerichtshof das Urteil.",
+   "line": 19
+  },
+  {
+   "s": 79.206,
+   "e": 80.666,
+   "text": "Die meisten Juwelen sind heute wieder",
+   "line": 20
+  },
+  {
+   "s": 80.666,
+   "e": 82.7,
+   "text": "im Grünen Gewölbe zu sehen.",
+   "line": 20
+  },
+  {
+   "s": 82.7,
+   "e": 84.5,
+   "text": "Doch nach letzten Berichten fehlen",
+   "line": 21
+  },
+  {
+   "s": 84.5,
+   "e": 85.58,
+   "text": "einige der wertvollsten",
+   "line": 21
+  },
+  {
+   "s": 85.58,
+   "e": 86.718,
+   "text": "Stücke noch immer.",
+   "line": 21
+  },
+  {
+   "s": 86.718,
+   "e": 88.058,
+   "text": "Darunter eine Schulterzier",
+   "line": 22
+  },
+  {
+   "s": 88.058,
+   "e": 90.396,
+   "text": "mit dem Diamanten Sächsischer Weißer.",
+   "line": 22
+  },
+  {
+   "s": 90.396,
+   "e": 91.714,
+   "text": "Wo sind sie? Zerlegt,",
+   "line": 23
+  },
+  {
+   "s": 91.714,
+   "e": 93.577,
+   "text": "verkauft oder irgendwo versteckt?",
+   "line": 23
+  },
+  {
+   "s": 93.577,
+   "e": 95.17,
+   "text": "Was denkst du?",
+   "line": 24
+  }
+ ],
+ "voice": [
+  {
+   "s": 0.3,
+   "src": "crime/8/voice/line_01.mp3"
+  },
+  {
+   "s": 5.206,
+   "src": "crime/8/voice/line_02.mp3"
+  },
+  {
+   "s": 7.582,
+   "src": "crime/8/voice/line_03.mp3"
+  },
+  {
+   "s": 12.236,
+   "src": "crime/8/voice/line_04.mp3"
+  },
+  {
+   "s": 15.663,
+   "src": "crime/8/voice/line_05.mp3"
+  },
+  {
+   "s": 20.104,
+   "src": "crime/8/voice/line_06.mp3"
+  },
+  {
+   "s": 24.716,
+   "src": "crime/8/voice/line_07.mp3"
+  },
+  {
+   "s": 29.413,
+   "src": "crime/8/voice/line_08.mp3"
+  },
+  {
+   "s": 33.606,
+   "src": "crime/8/voice/line_09.mp3"
+  },
+  {
+   "s": 38.144,
+   "src": "crime/8/voice/line_10.mp3"
+  },
+  {
+   "s": 41.998,
+   "src": "crime/8/voice/line_11.mp3"
+  },
+  {
+   "s": 45.261,
+   "src": "crime/8/voice/line_12.mp3"
+  },
+  {
+   "s": 48.585,
+   "src": "crime/8/voice/line_13.mp3"
+  },
+  {
+   "s": 52.199,
+   "src": "crime/8/voice/line_14.mp3"
+  },
+  {
+   "s": 55.696,
+   "src": "crime/8/voice/line_15.mp3"
+  },
+  {
+   "s": 61.511,
+   "src": "crime/8/voice/line_16.mp3"
+  },
+  {
+   "s": 66.179,
+   "src": "crime/8/voice/line_17.mp3"
+  },
+  {
+   "s": 72.441,
+   "src": "crime/8/voice/line_18.mp3"
+  },
+  {
+   "s": 75.181,
+   "src": "crime/8/voice/line_19.mp3"
+  },
+  {
+   "s": 79.286,
+   "src": "crime/8/voice/line_20.mp3"
+  },
+  {
+   "s": 82.78,
+   "src": "crime/8/voice/line_21.mp3"
+  },
+  {
+   "s": 86.798,
+   "src": "crime/8/voice/line_22.mp3"
+  },
+  {
+   "s": 90.476,
+   "src": "crime/8/voice/line_23.mp3"
+  },
+  {
+   "s": 93.657,
+   "src": "crime/8/voice/line_24.mp3"
+  }
+ ],
+ "music": null,
+ "musicVolume": 0.14,
+ "fonts": [
+  {
+   "family": "Source Sans 3 Variable",
+   "file": "crime/fonts/source-sans-3-latin-wght-normal.woff2",
+   "range": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD",
+   "weight": "200 900",
+   "style": "normal"
+  },
+  {
+   "family": "Courier Prime",
+   "file": "crime/fonts/courier-prime-latin-400-normal.woff2",
+   "range": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD",
+   "weight": "400",
+   "style": "normal"
+  },
+  {
+   "family": "Courier Prime",
+   "file": "crime/fonts/courier-prime-latin-700-normal.woff2",
+   "range": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD",
+   "weight": "700",
+   "style": "normal"
+  },
+  {
+   "family": "Merriweather",
+   "file": "crime/fonts/merriweather-latin-700-normal.woff2",
+   "range": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD",
+   "weight": "700",
+   "style": "normal"
+  },
+  {
+   "family": "Merriweather",
+   "file": "crime/fonts/merriweather-latin-700-italic.woff2",
+   "range": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD",
+   "weight": "700",
+   "style": "italic"
+  },
+  {
+   "family": "Patrick Hand",
+   "file": "crime/fonts/patrick-hand-latin-400-normal.woff2",
+   "range": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD",
+   "weight": "400",
+   "style": "normal"
+  }
+ ],
+ "fx": {
+  "depth": true,
+  "blur": true,
+  "grain": 0.1
+ },
+ "sfx": "crime/8/sfx.wav",
+ "sfxVolume": 1.0
+}

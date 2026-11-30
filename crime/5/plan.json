@@ -1,0 +1,2639 @@
+{
+ "duration": 99.726,
+ "lang": "de",
+ "title": "Der Fall Hinterkaifeck",
+ "aiTag": "KI-Illustration",
+ "timeline": {
+  "labels": [
+   "1922",
+   "1923",
+   "1955",
+   "2007",
+   "HEUTE"
+  ],
+  "marks": [
+   15.54,
+   71.251,
+   75.128,
+   78.803,
+   88.422
+  ],
+  "idx": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "faces": {
+  "sub": "Source Sans 3 Variable",
+  "mono": "Courier Prime",
+  "serif": "Merriweather",
+  "hand": "Patrick Hand"
+ },
+ "bg": "crime/5/bg.jpg",
+ "scenes": [
+  {
+   "s": 0.0,
+   "e": 4.639,
+   "scene": 1,
+   "head": {
+    "kicker": "AKTE 1922",
+    "title": "Hinterkaifeck",
+    "mode": "top",
+    "from": null,
+    "s": 0.0
+   },
+   "items": [
+    {
+     "type": "photo",
+     "src": "crime/5/img/farm.jpg",
+     "w": 1400,
+     "h": 1092,
+     "box": [
+      0,
+      0,
+      1080,
+      1920
+     ],
+     "ai": false,
+     "rot": 0,
+     "credit": "Andreas Biegleder / Public domain",
+     "bleed": true,
+     "depth": "crime/5/img/farm.depth.jpg",
+     "view": [
+      0.28063,
+      0.0,
+      0.71937,
+      1.0
+     ],
+     "drift": 0.1,
+     "label": "Hof Hinterkaifeck · 1922",
+     "rings": [],
+     "s": 0.0
+    },
+    {
+     "type": "photo",
+     "src": "crime/5/img/plots.jpg",
+     "w": 1400,
+     "h": 1235,
+     "box": [
+      0,
+      0,
+      1080,
+      1920
+     ],
+     "ai": false,
+     "rot": 0,
+     "credit": "Königlich Bayerisches Vermessungsamt / Public domain",
+     "bleed": true,
+     "depth": "crime/5/img/plots.depth.jpg",
+     "view": [
+      0.2199,
+      0.0,
+      0.7161,
+      1.0
+     ],
+     "drift": 0.1,
+     "label": "Flurkarte: Hof Hinterkaifeck",
+     "rings": [
+      {
+       "s": 2.85,
+       "box": [
+        0.4,
+        0.27,
+        0.53,
+        0.4
+       ],
+       "shape": "ellipse",
+       "color": "red"
+      }
+     ],
+     "s": 2.17
+    },
+    {
+     "type": "tape",
+     "text": "Wer war im Haus?",
+     "color": "red",
+     "px": 74,
+     "x": 540,
+     "y": 1240,
+     "align": "center",
+     "rot": -2.87,
+     "s": 0.0
+    },
+    {
+     "type": "tape",
+     "text": "HINEIN – NICHT HERAUS",
+     "color": "white",
+     "px": 50,
+     "x": 540,
+     "y": 1110,
+     "align": "center",
+     "rot": 2.8,
+     "s": 2.25
+    }
+   ],
+   "credit": "Foto: Andreas Biegleder / Public domain · Königlich Bayerisches Vermessungsamt / Public domain",
+   "edit": "hook"
+  },
+  {
+   "s": 4.639,
+   "e": 8.072,
+   "scene": 2,
+   "head": {
+    "kicker": "AKTE 1922",
+    "title": "Hinterkaifeck",
+    "mode": "top",
+    "from": "top",
+    "s": 4.639
+   },
+   "items": [
+    {
+     "type": "photo",
+     "src": "crime/5/img/sterbe.jpg",
+     "w": 1149,
+     "h": 2000,
+     "box": [
+      245.0,
+      388.3,
+      590,
+      983.3
+     ],
+     "ai": false,
+     "rot": -1.7,
+     "credit": "Burkhard Mücke / CC BY-SA 4.0",
+     "view": [
+      0.0,
+      0.01173,
+      1.0,
+      0.98827
+     ],
+     "drift": 0.1,
+     "label": "Sterbebild der sechs Opfer",
+     "rings": [],
+     "s": 4.639
+    },
+    {
+     "type": "tape",
+     "text": "6 TOTE",
+     "color": "red",
+     "px": 72,
+     "x": 815,
+     "y": 480,
+     "align": "center",
+     "rot": -1,
+     "s": 6.389
+    }
+   ],
+   "hush": true,
+   "credit": "Foto: Burkhard Mücke / CC BY-SA 4.0",
+   "edit": "place"
+  },
+  {
+   "s": 8.072,
+   "e": 11.95,
+   "scene": 3,
+   "head": {
+    "kicker": "AKTE 1922",
+    "title": "Hinterkaifeck",
+    "mode": "top",
+    "from": "top",
+    "s": 8.072
+   },
+   "items": [
+    {
+     "type": "card",
+     "style": "folder",
+     "box": [
+      90.0,
+      441.0,
+      900,
+      960
+     ],
+     "rot": -0.43,
+     "head": "",
+     "rows": [],
+     "tab": "AKTE · HINTERKAIFECK",
+     "corner": "1922",
+     "note": null,
+     "stamp": null,
+     "s": 8.072
+    },
+    {
+     "type": "photo",
+     "src": "crime/5/img/poster.jpg",
+     "w": 1306,
+     "h": 2000,
+     "box": [
+      290.0,
+      467.2,
+      500,
+      765.7
+     ],
+     "ai": false,
+     "rot": 0.85,
+     "credit": "Burkhard Mücke / CC BY-SA 4.0",
+     "view": [
+      0.01009,
+      0.0,
+      0.98991,
+      1.0
+     ],
+     "drift": 0.1,
+     "label": "Fahndungsplakat · April 1922",
+     "rings": [],
+     "s": 8.298
+    },
+    {
+     "type": "tape",
+     "text": "bekanntester Fall",
+     "color": "yellow",
+     "px": 67,
+     "x": 330,
+     "y": 1305,
+     "align": "center",
+     "rot": -2.41,
+     "s": 9.73
+    },
+    {
+     "type": "tape",
+     "text": "ungelöst",
+     "color": "red",
+     "px": 62,
+     "x": 770,
+     "y": 1305,
+     "align": "center",
+     "rot": 2.51,
+     "s": 10.401
+    }
+   ],
+   "credit": "Foto: Burkhard Mücke / CC BY-SA 4.0",
+   "edit": "where"
+  },
+  {
+   "s": 11.95,
+   "e": 13.1,
+   "scene": 4,
+   "head": {
+    "kicker": "AKTE 1922",
+    "title": "Hinterkaifeck",
+    "mode": "top",
+    "from": "top",
+    "s": 11.95
+   },
+   "items": [
+    {
+     "type": "photo",
+     "src": "crime/5/img/farm2.jpg",
+     "w": 1400,
+     "h": 627,
+     "box": [
+      150.0,
+      440.8,
+      780,
+      433.3
+     ],
+     "ai": false,
+     "rot": -1.58,
+     "credit": "Unknown authorUnknown author / Public domain",
+     "view": [
+      0.08452,
+      0.0,
+      0.91548,
+      1.0
+     ],
+     "drift": 0.1,
+     "label": "Hof Hinterkaifeck (vor 1922)",
+     "rings": [],
+     "s": 11.95
+    },
+    {
+     "type": "tape",
+     "text": "ein einsamer Hof",
+     "color": "yellow",
+     "px": 67,
+     "x": 134.0,
+     "y": 450.8,
+     "align": "left",
+     "rot": 1.61,
+     "s": 12.222
+    }
+   ],
+   "credit": "Foto: Unknown authorUnknown author / Public domain",
+   "edit": "place"
+  },
+  {
+   "s": 13.1,
+   "e": 17.341,
+   "scene": 5,
+   "head": {
+    "kicker": "AKTE 1922",
+    "title": "Hinterkaifeck",
+    "mode": "top",
+    "from": "top",
+    "s": 13.1
+   },
+   "items": [
+    {
+     "type": "photo",
+     "src": "crime/5/img/map.jpg",
+     "w": 1688,
+     "h": 2000,
+     "box": [
+      150.8,
+      404.9,
+      778.4,
+      922.3
+     ],
+     "ai": false,
+     "rot": -1.6,
+     "credit": "NordNordWest / CC BY-SA 3.0 de",
+     "view": [
+      0.00291,
+      0.0,
+      0.99709,
+      1.0
+     ],
+     "drift": 0,
+     "label": "Schrobenhausen, Oberbayern",
+     "zoom": {
+      "to": [
+       0.36,
+       0.55743,
+       0.8,
+       1.0
+      ],
+      "s": 13.22,
+      "e": 14.42
+     },
+     "rings": [
+      {
+       "s": 13.22,
+       "box": [
+        0.566,
+        0.818,
+        0.586,
+        0.838
+       ],
+       "shape": "pin",
+       "color": "yellow"
+      }
+     ],
+     "s": 13.1
+    },
+    {
+     "type": "tape",
+     "text": "Frühjahr 1922",
+     "color": "yellow",
+     "px": 67,
+     "x": 134.8,
+     "y": 414.9,
+     "align": "left",
+     "rot": 3.36,
+     "s": 15.02
+    }
+   ],
+   "credit": "Foto: NordNordWest / CC BY-SA 3.0 de",
+   "edit": "detail"
+  },
+  {
+   "s": 17.341,
+   "e": 20.76,
+   "scene": 6,
+   "head": {
+    "kicker": "AKTE 1922",
+    "title": "Hinterkaifeck",
+    "mode": "top",
+    "from": "top",
+    "s": 17.341
+   },
+   "items": [
+    {
+     "type": "card",
+     "style": "paper",
+     "box": [
+      110.0,
+      710.0,
+      860,
+      422
+     ],
+     "rot": -0.89,
+     "head": "FAMILIE GRUBER",
+     "rows": [
+      {
+       "l": "Andreas Gruber",
+       "r": "Bauer",
+       "s": 18.411,
+       "color": ""
+      },
+      {
+       "l": "Cäzilia",
+       "r": "Ehefrau",
+       "s": 19.511,
+       "color": ""
+      }
+     ],
+     "tab": "",
+     "corner": "",
+     "note": null,
+     "stamp": null,
+     "s": 17.341
+    }
+   ],
+   "credit": "",
+   "edit": "who"
+  },
+  {
+   "s": 20.76,
+   "e": 25.219,
+   "scene": 7,
+   "head": {
+    "kicker": "AKTE 1922",
+    "title": "Hinterkaifeck",
+    "mode": "top",
+    "from": "top",
+    "s": 20.76
+   },
+   "items": [
+    {
+     "type": "photo",
+     "src": "crime/5/img/tree.jpg",
+     "w": 1804,
+     "h": 1158,
+     "box": [
+      140.0,
+      609.3,
+      800,
+      513.5
+     ],
+     "ai": false,
+     "rot": -2.04,
+     "credit": "Burkhard Mücke / CC BY-SA 4.0",
+     "view": [
+      0.0,
+      0.01014,
+      1.0,
+      0.98986
+     ],
+     "drift": 0,
+     "label": "Stammbaum der Familie Gruber",
+     "zoom": {
+      "to": [
+       0.01337,
+       0.26,
+       0.66663,
+       0.9
+      ],
+      "s": 21.681,
+      "e": 23.081
+     },
+     "rings": [
+      {
+       "s": 21.965,
+       "box": [
+        0.255,
+        0.48,
+        0.457,
+        0.62
+       ],
+       "shape": "ellipse",
+       "color": "red"
+      },
+      {
+       "s": 23.134,
+       "box": [
+        0.266,
+        0.63,
+        0.426,
+        0.75
+       ],
+       "shape": "ellipse",
+       "color": "yellow"
+      }
+     ],
+     "s": 20.76
+    },
+    {
+     "type": "tape",
+     "text": "Tochter Viktoria",
+     "color": "yellow",
+     "px": 67,
+     "x": 124.0,
+     "y": 619.3,
+     "align": "left",
+     "rot": 3.27,
+     "s": 21.681
+    },
+    {
+     "type": "tape",
+     "text": "Cäzilia und Josef",
+     "color": "yellow",
+     "px": 67,
+     "x": 640,
+     "y": 1225,
+     "align": "center",
+     "rot": -0.9,
+     "s": 23.689
+    }
+   ],
+   "credit": "Foto: Burkhard Mücke / CC BY-SA 4.0",
+   "edit": "detail"
+  },
+  {
+   "s": 25.219,
+   "e": 28.984,
+   "scene": 8,
+   "head": {
+    "kicker": "AKTE 1922",
+    "title": "Hinterkaifeck",
+    "mode": "top",
+    "from": "top",
+    "s": 25.219
+   },
+   "items": [
+    {
+     "type": "photo",
+     "src": "crime/5/img/stube.jpg",
+     "w": 1400,
+     "h": 937,
+     "box": [
+      150.0,
+      396.5,
+      780,
+      522.0
+     ],
+     "ai": false,
+     "rot": -0.96,
+     "credit": "arne.list / CC BY-SA 2.0",
+     "view": [
+      0.0,
+      0.00924,
+      1.0,
+      0.99076
+     ],
+     "drift": 0.1,
+     "label": "Bauernstube (Symbolbild)",
+     "rings": [],
+     "s": 25.219
+    },
+    {
+     "type": "tape",
+     "text": "ENDE MÄRZ",
+     "color": "white",
+     "px": 67,
+     "x": 134.0,
+     "y": 406.5,
+     "align": "left",
+     "rot": -1,
+     "s": 25.442
+    },
+    {
+     "type": "tape",
+     "text": "seltsame Dinge",
+     "color": "red",
+     "px": 62,
+     "x": 540,
+     "y": 1010,
+     "align": "center",
+     "rot": -1,
+     "s": 27.749
+    }
+   ],
+   "credit": "Foto: arne.list / CC BY-SA 2.0",
+   "edit": "place"
+  },
+  {
+   "s": 28.984,
+   "e": 32.135,
+   "scene": 9,
+   "head": {
+    "kicker": "AKTE 1922",
+    "title": "Hinterkaifeck",
+    "mode": "top",
+    "from": "top",
+    "s": 28.984
+   },
+   "items": [
+    {
+     "type": "photo",
+     "src": "crime/5/img/trail.jpg",
+     "w": 1050,
+     "h": 1400,
+     "box": [
+      85.0,
+      453.3,
+      430,
+      573.3
+     ],
+     "ai": false,
+     "rot": -2.12,
+     "credit": "espinr / CC BY 2.0",
+     "view": [
+      0.00853,
+      0.0,
+      0.99147,
+      1.0
+     ],
+     "drift": 0.1,
+     "label": "Symbolbild",
+     "rings": [],
+     "s": 28.984
+    },
+    {
+     "type": "photo",
+     "src": "crime/5/img/plots.jpg",
+     "w": 1400,
+     "h": 1235,
+     "box": [
+      480.0,
+      839.5,
+      500,
+      441.1
+     ],
+     "ai": false,
+     "rot": 1.59,
+     "credit": "Königlich Bayerisches Vermessungsamt / Public domain",
+     "view": [
+      0.0,
+      0.00393,
+      1.0,
+      0.99607
+     ],
+     "drift": 0.1,
+     "label": "Flurkarte: Hof Hinterkaifeck",
+     "rings": [
+      {
+       "s": 30.174,
+       "box": [
+        0.4,
+        0.27,
+        0.53,
+        0.4
+       ],
+       "shape": "ellipse",
+       "color": "red"
+      }
+     ],
+     "s": 30.034
+    },
+    {
+     "type": "tape",
+     "text": "Spuren im Schnee",
+     "color": "yellow",
+     "px": 67,
+     "x": 69.0,
+     "y": 463.3,
+     "align": "left",
+     "rot": -0.72,
+     "s": 29.189
+    },
+    {
+     "type": "tape",
+     "text": "ZUM HOF",
+     "color": "white",
+     "px": 67,
+     "x": 730.0,
+     "y": 779.2,
+     "align": "center",
+     "rot": 1.08,
+     "s": 30.174
+    },
+    {
+     "type": "tape",
+     "text": "nicht zurück",
+     "color": "red",
+     "px": 62,
+     "x": 730,
+     "y": 1375,
+     "align": "center",
+     "rot": -3.24,
+     "s": 31.334
+    }
+   ],
+   "credit": "Foto: espinr / CC BY 2.0 · Königlich Bayerisches Vermessungsamt / Public domain",
+   "edit": "pair"
+  },
+  {
+   "s": 32.135,
+   "e": 34.065,
+   "scene": 10,
+   "head": {
+    "kicker": "AKTE 1922",
+    "title": "Hinterkaifeck",
+    "mode": "top",
+    "from": "top",
+    "s": 32.135
+   },
+   "items": [
+    {
+     "type": "sticker",
+     "src": "crime/5/img/key.png",
+     "w": 1367,
+     "h": 1227,
+     "box": [
+      220.0,
+      589.9,
+      640,
+      574.5
+     ],
+     "ai": false,
+     "rot": -18,
+     "credit": "~Brenda-Starr~ / CC BY 2.0",
+     "s": 32.135
+    },
+    {
+     "type": "tape",
+     "text": "Symbolbild",
+     "color": "white",
+     "px": 30,
+     "x": 540.0,
+     "y": 562.9,
+     "align": "center",
+     "rot": 2.96,
+     "s": 32.135
+    },
+    {
+     "type": "tape",
+     "text": "Hausschlüssel weg",
+     "color": "red",
+     "px": 62,
+     "x": 540.0,
+     "y": 1232.6,
+     "align": "center",
+     "rot": -0.71,
+     "s": 33.125
+    }
+   ],
+   "credit": "Foto: ~Brenda-Starr~ / CC BY 2.0",
+   "edit": "object"
+  },
+  {
+   "s": 34.065,
+   "e": 36.109,
+   "scene": 11,
+   "head": {
+    "kicker": "AKTE 1922",
+    "title": "Hinterkaifeck",
+    "mode": "top",
+    "from": "top",
+    "s": 34.065
+   },
+   "items": [
+    {
+     "type": "photo",
+     "src": "crime/5/img/attic.jpg",
+     "w": 1920,
+     "h": 1440,
+     "box": [
+      140.0,
+      566.1,
+      800,
+      600.0
+     ],
+     "ai": false,
+     "rot": -2.54,
+     "credit": "Wikitarisch / CC BY 4.0",
+     "view": [
+      0.0,
+      0.00604,
+      1.0,
+      0.99396
+     ],
+     "drift": 0,
+     "label": "Dachboden (Symbolbild)",
+     "zoom": {
+      "to": [
+       0.2467,
+       0.08,
+       0.7933,
+       0.62
+      ],
+      "s": 34.425,
+      "e": 36.025
+     },
+     "rings": [],
+     "s": 34.065
+    },
+    {
+     "type": "tape",
+     "text": "AUF DEM DACHBODEN",
+     "color": "white",
+     "px": 67,
+     "x": 124.0,
+     "y": 576.1,
+     "align": "left",
+     "rot": -1,
+     "s": 34.425
+    },
+    {
+     "type": "tape",
+     "text": "Schritte",
+     "color": "red",
+     "px": 62,
+     "x": 956.0,
+     "y": 866.1,
+     "align": "right",
+     "rot": -1,
+     "s": 35.345
+    }
+   ],
+   "credit": "Foto: Wikitarisch / CC BY 4.0",
+   "edit": "detail"
+  },
+  {
+   "s": 36.109,
+   "e": 40.373,
+   "scene": 12,
+   "head": {
+    "kicker": "AKTE 1922",
+    "title": "Hinterkaifeck",
+    "mode": "top",
+    "from": "top",
+    "s": 36.109
+   },
+   "items": [
+    {
+     "type": "photo",
+     "src": "crime/5/img/door.jpg",
+     "w": 1050,
+     "h": 1400,
+     "box": [
+      284.7,
+      536.7,
+      510.6,
+      680.8
+     ],
+     "ai": false,
+     "rot": -1.84,
+     "credit": "Infrogmation / CC BY 2.0",
+     "view": [
+      0.00715,
+      0.0,
+      0.99285,
+      1.0
+     ],
+     "drift": 0.1,
+     "label": "Treppe (Symbolbild)",
+     "rings": [],
+     "s": 36.109
+    },
+    {
+     "type": "tape",
+     "text": "DIE FRÜHERE MAGD",
+     "color": "white",
+     "px": 67,
+     "x": 540.0,
+     "y": 476.4,
+     "align": "center",
+     "rot": 1.18,
+     "s": 36.347
+    },
+    {
+     "type": "tape",
+     "text": "ging Monate zuvor",
+     "color": "yellow",
+     "px": 67,
+     "x": 268.7,
+     "y": 877.1,
+     "align": "left",
+     "rot": -2.9,
+     "s": 37.417
+    },
+    {
+     "type": "tape",
+     "text": "„Dort spukt es“",
+     "color": "red",
+     "px": 62,
+     "x": 540,
+     "y": 1260,
+     "align": "center",
+     "rot": 1.09,
+     "s": 39.359
+    }
+   ],
+   "credit": "Foto: Infrogmation / CC BY 2.0",
+   "edit": "figure"
+  },
+  {
+   "s": 40.373,
+   "e": 45.849,
+   "scene": 13,
+   "head": {
+    "kicker": "AKTE 1922",
+    "title": "Hinterkaifeck",
+    "mode": "top",
+    "from": "top",
+    "s": 40.373
+   },
+   "items": [
+    {
+     "type": "photo",
+     "src": "crime/5/img/track.jpg",
+     "w": 1920,
+     "h": 1440,
+     "box": [
+      174.0,
+      383.0,
+      732.0,
+      549.0
+     ],
+     "ai": false,
+     "rot": -2.13,
+     "credit": "Peter Barr / CC BY-SA 2.0",
+     "view": [
+      0.0,
+      0.00663,
+      1.0,
+      0.99337
+     ],
+     "drift": 0.1,
+     "label": "Feldweg im Schnee (Symbolbild)",
+     "rings": [],
+     "s": 40.373
+    },
+    {
+     "type": "card",
+     "style": "paper",
+     "box": [
+      100.0,
+      953.9,
+      880,
+      505.1
+     ],
+     "rot": 0.58,
+     "head": "31.03.1922",
+     "rows": [
+      {
+       "l": "Neue Magd",
+       "r": "kommt an",
+       "s": 40.648,
+       "color": ""
+      },
+      {
+       "l": "Maria Baumgartner",
+       "r": "",
+       "s": 44.32,
+       "color": ""
+      }
+     ],
+     "tab": "",
+     "corner": "",
+     "note": null,
+     "stamp": null,
+     "s": 40.373
+    }
+   ],
+   "credit": "Foto: Peter Barr / CC BY-SA 2.0",
+   "edit": "timeline"
+  },
+  {
+   "s": 45.849,
+   "e": 48.473,
+   "scene": 14,
+   "head": {
+    "kicker": "AKTE 1922",
+    "title": "Hinterkaifeck",
+    "mode": "top",
+    "from": "top",
+    "s": 45.849
+   },
+   "items": [
+    {
+     "type": "photo",
+     "src": "crime/5/img/sterbe_m.jpg",
+     "w": 1612,
+     "h": 901,
+     "box": [
+      140.0,
+      642.5,
+      800,
+      447.1
+     ],
+     "ai": false,
+     "rot": -1.17,
+     "credit": "Burkhard Mücke / CC BY-SA 4.0",
+     "view": [
+      0.0,
+      0.01436,
+      1.0,
+      0.98564
+     ],
+     "drift": 0.1,
+     "label": "Sterbebild · 1922",
+     "rings": [
+      {
+       "s": 47.648,
+       "box": [
+        0.08,
+        0.52,
+        0.92,
+        0.84
+       ],
+       "shape": "ellipse",
+       "color": "red"
+      }
+     ],
+     "s": 45.849
+    },
+    {
+     "type": "tape",
+     "text": "ERSTER TAG",
+     "color": "white",
+     "px": 67,
+     "x": 124.0,
+     "y": 652.5,
+     "align": "left",
+     "rot": -1,
+     "s": 46.253
+    },
+    {
+     "type": "tape",
+     "text": "und ihr letzter",
+     "color": "red",
+     "px": 62,
+     "x": 700,
+     "y": 1200,
+     "align": "center",
+     "rot": -1,
+     "s": 47.648
+    }
+   ],
+   "credit": "Foto: Burkhard Mücke / CC BY-SA 4.0",
+   "edit": "detail"
+  },
+  {
+   "s": 48.473,
+   "e": 51.337,
+   "scene": 15,
+   "head": {
+    "kicker": "AKTE 1922",
+    "title": "Hinterkaifeck",
+    "mode": "top",
+    "from": "top",
+    "s": 48.473
+   },
+   "items": [
+    {
+     "type": "photo",
+     "src": "crime/5/img/memo.jpg",
+     "w": 1424,
+     "h": 2000,
+     "box": [
+      0,
+      0,
+      1080,
+      1920
+     ],
+     "ai": false,
+     "rot": 0,
+     "credit": "Christian Greller from Regenstauf, Germany / CC BY 2.0",
+     "bleed": true,
+     "depth": "crime/5/img/memo.depth.jpg",
+     "view": [
+      0.10499,
+      0.0,
+      0.89501,
+      1.0
+     ],
+     "drift": 0.1,
+     "label": "Gedenkstein am Tatort",
+     "rings": [],
+     "s": 48.473
+    },
+    {
+     "type": "tape",
+     "text": "IN DIESER NACHT",
+     "color": "white",
+     "px": 54,
+     "x": 540,
+     "y": 470,
+     "align": "center",
+     "rot": -1,
+     "s": 48.644
+    },
+    {
+     "type": "tape",
+     "text": "alle sechs getötet",
+     "color": "red",
+     "px": 66,
+     "x": 540,
+     "y": 1240,
+     "align": "center",
+     "rot": -1,
+     "s": 50.283
+    }
+   ],
+   "hush": true,
+   "credit": "Foto: Christian Greller from Regenstauf, Germany / CC BY 2.0",
+   "edit": "place"
+  },
+  {
+   "s": 51.337,
+   "e": 54.128,
+   "scene": 16,
+   "head": {
+    "kicker": "AKTE 1922",
+    "title": "Hinterkaifeck",
+    "mode": "top",
+    "from": "top",
+    "s": 51.337
+   },
+   "items": [
+    {
+     "type": "photo",
+     "src": "crime/5/img/haue.jpg",
+     "w": 1920,
+     "h": 1202,
+     "box": [
+      140.0,
+      615.7,
+      800,
+      500.8
+     ],
+     "ai": false,
+     "rot": -1.96,
+     "credit": "Burkhard Mücke / CC BY-SA 4.0",
+     "view": [
+      0.0,
+      0.01087,
+      1.0,
+      0.98913
+     ],
+     "drift": 0.1,
+     "label": "Reuthaue (mutmaßl. Tatwaffe)",
+     "rings": [
+      {
+       "s": 52.327,
+       "box": [
+        0.02,
+        0.05,
+        0.5,
+        0.8
+       ],
+       "shape": "ellipse",
+       "color": "yellow"
+      }
+     ],
+     "s": 51.337
+    },
+    {
+     "type": "tape",
+     "text": "GILT ALS TATWAFFE",
+     "color": "white",
+     "px": 67,
+     "x": 124.0,
+     "y": 625.7,
+     "align": "left",
+     "rot": -1,
+     "s": 51.547
+    },
+    {
+     "type": "tape",
+     "text": "eine Art Hacke",
+     "color": "yellow",
+     "px": 67,
+     "x": 956.0,
+     "y": 866.1,
+     "align": "right",
+     "rot": -0.93,
+     "s": 53.447
+    }
+   ],
+   "credit": "Foto: Burkhard Mücke / CC BY-SA 4.0",
+   "edit": "detail"
+  },
+  {
+   "s": 54.128,
+   "e": 57.706,
+   "scene": 17,
+   "head": {
+    "kicker": "AKTE 1922",
+    "title": "Hinterkaifeck",
+    "mode": "top",
+    "from": "top",
+    "s": 54.128
+   },
+   "items": [
+    {
+     "type": "tape",
+     "text": "Das Unheimlichste",
+     "color": "white",
+     "px": 85,
+     "x": 540.0,
+     "y": 921.0,
+     "align": "center",
+     "rot": -3.31,
+     "s": 54.313
+    },
+    {
+     "type": "tape",
+     "text": "Der Täter blieb?",
+     "color": "red",
+     "px": 70,
+     "x": 540,
+     "y": 1010,
+     "align": "center",
+     "rot": 1.3,
+     "s": 55.878
+    }
+   ],
+   "credit": "",
+   "edit": "statement"
+  },
+  {
+   "s": 57.706,
+   "e": 60.897,
+   "scene": 18,
+   "head": {
+    "kicker": "AKTE 1922",
+    "title": "Hinterkaifeck",
+    "mode": "top",
+    "from": "top",
+    "s": 57.706
+   },
+   "items": [
+    {
+     "type": "photo",
+     "src": "crime/5/img/stall.jpg",
+     "w": 1600,
+     "h": 1140,
+     "box": [
+      154.7,
+      383.0,
+      770.5,
+      549.0
+     ],
+     "ai": false,
+     "rot": -2.49,
+     "credit": "Möbius, Walter (Herstellung) (Fotograf) / CC BY-SA 4.0",
+     "view": [
+      0.0,
+      0.00759,
+      1.0,
+      0.99241
+     ],
+     "drift": 0.1,
+     "label": "Kuhstall (Symbolbild)",
+     "rings": [],
+     "s": 57.706
+    },
+    {
+     "type": "tape",
+     "text": "TAGE NACH DER TAT",
+     "color": "white",
+     "px": 67,
+     "x": 540.0,
+     "y": 391.0,
+     "align": "center",
+     "rot": -1,
+     "s": 57.883
+    },
+    {
+     "type": "tape",
+     "text": "jemand versorgt das Vieh",
+     "color": "red",
+     "px": 62,
+     "x": 540,
+     "y": 1010,
+     "align": "center",
+     "rot": -1,
+     "s": 58.796
+    }
+   ],
+   "credit": "Foto: Möbius, Walter (Herstellung) (Fotograf) / CC BY-SA 4.0",
+   "edit": "place"
+  },
+  {
+   "s": 60.897,
+   "e": 65.597,
+   "scene": 19,
+   "head": {
+    "kicker": "AKTE 1922",
+    "title": "Hinterkaifeck",
+    "mode": "top",
+    "from": "top",
+    "s": 60.897
+   },
+   "items": [
+    {
+     "type": "photo",
+     "src": "crime/5/img/stadel.jpg",
+     "w": 1400,
+     "h": 477,
+     "box": [
+      85.0,
+      428.1,
+      470,
+      261.1
+     ],
+     "ai": false,
+     "rot": -1.96,
+     "credit": "Burkhard Mücke / CC BY-SA 4.0",
+     "view": [
+      0.17697,
+      0.0,
+      0.82303,
+      1.0
+     ],
+     "drift": 0.1,
+     "label": "Der Stadel · 1922",
+     "rings": [],
+     "s": 60.897
+    },
+    {
+     "type": "stat",
+     "x": 110,
+     "y": 749.2,
+     "rows": [
+      {
+       "n": "4 Tage",
+       "text": "bis zur\nEntdeckung",
+       "s": 61.307,
+       "color": "white"
+      },
+      {
+       "n": "4 + 2",
+       "text": "Scheune · Haus",
+       "s": 63.908,
+       "color": "red"
+      }
+     ],
+     "s": 60.897
+    }
+   ],
+   "credit": "Foto: Burkhard Mücke / CC BY-SA 4.0",
+   "edit": "number"
+  },
+  {
+   "s": 65.597,
+   "e": 69.921,
+   "scene": 20,
+   "head": {
+    "kicker": "AKTE 1922",
+    "title": "Hinterkaifeck",
+    "mode": "top",
+    "from": "top",
+    "s": 65.597
+   },
+   "items": [
+    {
+     "type": "photo",
+     "src": "crime/5/img/poster_b.jpg",
+     "w": 1804,
+     "h": 1324,
+     "box": [
+      30.0,
+      532.5,
+      580,
+      425.7
+     ],
+     "ai": false,
+     "rot": -2.39,
+     "credit": "Burkhard Mücke / CC BY-SA 4.0",
+     "view": [
+      0.0,
+      0.00917,
+      1.0,
+      0.99083
+     ],
+     "drift": 0.1,
+     "label": "Fahndungsplakat · April 1922",
+     "rings": [],
+     "s": 65.597
+    },
+    {
+     "type": "photo",
+     "src": "crime/5/img/aussage.jpg",
+     "w": 1400,
+     "h": 1154,
+     "box": [
+      485.0,
+      854.9,
+      560,
+      461.6
+     ],
+     "ai": false,
+     "rot": 1.13,
+     "credit": "Burkhard Mücke / CC BY-SA 4.0",
+     "view": [
+      0.0,
+      0.00561,
+      1.0,
+      0.99439
+     ],
+     "drift": 0.1,
+     "label": "Zeugenaussage aus der Akte",
+     "rings": [],
+     "s": 66.947
+    },
+    {
+     "type": "tape",
+     "text": "Dutzende Verdächtige",
+     "color": "yellow",
+     "px": 67,
+     "x": 22,
+     "y": 542.5,
+     "align": "left",
+     "rot": -0.89,
+     "s": 66.267
+    },
+    {
+     "type": "tape",
+     "text": "keinem nachgewiesen",
+     "color": "red",
+     "px": 62,
+     "x": 600,
+     "y": 1400,
+     "align": "center",
+     "rot": 2.02,
+     "s": 67.827
+    }
+   ],
+   "credit": "Foto: Burkhard Mücke / CC BY-SA 4.0",
+   "edit": "pair"
+  },
+  {
+   "s": 69.921,
+   "e": 75.058,
+   "scene": 21,
+   "head": {
+    "kicker": "AKTE 1922",
+    "title": "Hinterkaifeck",
+    "mode": "top",
+    "from": "top",
+    "s": 69.921
+   },
+   "items": [
+    {
+     "type": "photo",
+     "src": "crime/5/img/haue1.jpg",
+     "w": 1400,
+     "h": 752,
+     "box": [
+      150.0,
+      440.8,
+      780,
+      433.3
+     ],
+     "ai": false,
+     "rot": -1.55,
+     "credit": "Burkhard Mücke / CC BY-SA 4.0",
+     "view": [
+      0.00169,
+      0.0,
+      0.99831,
+      1.0
+     ],
+     "drift": 0.1,
+     "label": "Reuthaue (mutmaßl. Tatwaffe)",
+     "rings": [],
+     "s": 69.921
+    },
+    {
+     "type": "tape",
+     "text": "1 JAHR SPÄTER",
+     "color": "white",
+     "px": 67,
+     "x": 134.0,
+     "y": 450.8,
+     "align": "left",
+     "rot": 0.76,
+     "s": 71.251
+    },
+    {
+     "type": "tape",
+     "text": "beim Abriss des Hofes",
+     "color": "yellow",
+     "px": 67,
+     "x": 946.0,
+     "y": 657.5,
+     "align": "right",
+     "rot": -0.57,
+     "s": 72.371
+    },
+    {
+     "type": "photo",
+     "src": "crime/5/img/attic2.jpg",
+     "w": 1920,
+     "h": 1258,
+     "box": [
+      260.0,
+      1012.0,
+      560,
+      366.9
+     ],
+     "ai": false,
+     "rot": 2.15,
+     "credit": "Adrian Tync / CC BY-SA 4.0",
+     "view": [
+      0.0,
+      0.01387,
+      1.0,
+      0.98613
+     ],
+     "drift": 0.1,
+     "label": "Dachboden (Symbolbild)",
+     "rings": [],
+     "s": 73.551
+    },
+    {
+     "type": "tape",
+     "text": "im Dachboden versteckt",
+     "color": "red",
+     "px": 62,
+     "x": 540.0,
+     "y": 1020.0,
+     "align": "center",
+     "rot": -3.2,
+     "s": 74.111
+    }
+   ],
+   "credit": "Foto: Burkhard Mücke / CC BY-SA 4.0 · Adrian Tync / CC BY-SA 4.0",
+   "edit": "fact"
+  },
+  {
+   "s": 75.058,
+   "e": 78.733,
+   "scene": 22,
+   "head": {
+    "kicker": "AKTE 1922",
+    "title": "Hinterkaifeck",
+    "mode": "top",
+    "from": "top",
+    "s": 75.058
+   },
+   "items": [
+    {
+     "type": "photo",
+     "src": "crime/5/img/doc1.jpg",
+     "w": 1349,
+     "h": 2000,
+     "box": [
+      169.7,
+      383.0,
+      740.6,
+      549.0
+     ],
+     "ai": false,
+     "rot": -1.82,
+     "credit": "Burkhard Mücke / CC BY-SA 4.0",
+     "view": [
+      0.0,
+      0.00343,
+      1.0,
+      0.49657
+     ],
+     "drift": 0.1,
+     "label": "Polizeiakte Hinterkaifeck",
+     "rings": [],
+     "s": 75.058
+    },
+    {
+     "type": "card",
+     "style": "paper",
+     "box": [
+      100.0,
+      953.9,
+      880,
+      505.1
+     ],
+     "rot": 0.58,
+     "head": "ERMITTLUNGEN",
+     "rows": [
+      {
+       "l": "1922",
+       "r": "Tat",
+       "s": 75.245,
+       "color": ""
+      },
+      {
+       "l": "1955",
+       "r": "eingestellt",
+       "s": 77.668,
+       "color": "red"
+      }
+     ],
+     "tab": "",
+     "corner": "",
+     "note": null,
+     "stamp": null,
+     "s": 75.058
+    }
+   ],
+   "credit": "Foto: Burkhard Mücke / CC BY-SA 4.0",
+   "edit": "timeline"
+  },
+  {
+   "s": 78.733,
+   "e": 83.191,
+   "scene": 23,
+   "head": {
+    "kicker": "AKTE 1922",
+    "title": "Hinterkaifeck",
+    "mode": "top",
+    "from": "top",
+    "s": 78.733
+   },
+   "items": [
+    {
+     "type": "photo",
+     "src": "crime/5/img/doc2.jpg",
+     "w": 1323,
+     "h": 2000,
+     "box": [
+      234.9,
+      404.9,
+      610.1,
+      922.3
+     ],
+     "ai": false,
+     "rot": -1.12,
+     "credit": "Burkhard Mücke / CC BY-SA 4.0",
+     "view": [
+      0.00801,
+      0.0,
+      0.99199,
+      1.0
+     ],
+     "drift": 0,
+     "label": "Polizeivermerk aus der Akte",
+     "zoom": {
+      "to": [
+       0.00801,
+       0.0,
+       0.99199,
+       1.0
+      ],
+      "s": 79.582,
+      "e": 80.982
+     },
+     "rings": [],
+     "s": 78.733
+    },
+    {
+     "type": "tape",
+     "text": "2007",
+     "color": "white",
+     "px": 67,
+     "x": 540.0,
+     "y": 412.9,
+     "align": "center",
+     "rot": -1,
+     "s": 78.935
+    },
+    {
+     "type": "tape",
+     "text": "angehende Kriminalbeamte",
+     "color": "yellow",
+     "px": 67,
+     "x": 540,
+     "y": 1260,
+     "align": "center",
+     "rot": -0.88,
+     "s": 80.663
+    }
+   ],
+   "credit": "Foto: Burkhard Mücke / CC BY-SA 4.0",
+   "edit": "detail"
+  },
+  {
+   "s": 83.191,
+   "e": 88.352,
+   "scene": 24,
+   "head": {
+    "kicker": "AKTE 1922",
+    "title": "Hinterkaifeck",
+    "mode": "top",
+    "from": "top",
+    "s": 83.191
+   },
+   "items": [
+    {
+     "type": "card",
+     "style": "paper",
+     "box": [
+      90.0,
+      421.0,
+      900,
+      1000
+     ],
+     "rot": -0.89,
+     "head": "ERGEBNIS 2007",
+     "rows": [
+      {
+       "l": "Täter",
+       "r": "bekannt?",
+       "s": 84.201,
+       "color": ""
+      },
+      {
+       "l": "Name",
+       "r": "nicht genannt",
+       "s": 85.681,
+       "color": "red"
+      }
+     ],
+     "tab": "",
+     "corner": "",
+     "note": null,
+     "stamp": {
+      "text": "AUS RÜCKSICHT\nAUF NACHKOMMEN",
+      "s": 86.681
+     },
+     "s": 83.191
+    }
+   ],
+   "credit": "",
+   "edit": "compare"
+  },
+  {
+   "s": 88.352,
+   "e": 92.006,
+   "scene": 25,
+   "head": {
+    "kicker": "AKTE 1922",
+    "title": "Hinterkaifeck",
+    "mode": "top",
+    "from": "top",
+    "s": 88.352
+   },
+   "items": [
+    {
+     "type": "photo",
+     "src": "crime/5/img/mahnmal.jpg",
+     "w": 1400,
+     "h": 1400,
+     "box": [
+      30.0,
+      455.3,
+      580,
+      580.0
+     ],
+     "ai": false,
+     "rot": -1.14,
+     "credit": "Kililuki / CC0",
+     "view": [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+     ],
+     "drift": 0.1,
+     "label": "Gedenkstätte Hinterkaifeck",
+     "rings": [],
+     "s": 88.352
+    },
+    {
+     "type": "photo",
+     "src": "crime/5/img/grab.jpg",
+     "w": 673,
+     "h": 1400,
+     "box": [
+      570.0,
+      666.7,
+      400,
+      666.7
+     ],
+     "ai": false,
+     "rot": 1.22,
+     "credit": "Benutzer:Tegernbach / CC BY-SA 3.0",
+     "view": [
+      0.0,
+      0.08732,
+      1.0,
+      0.91268
+     ],
+     "drift": 0.1,
+     "label": "Grabmal in Waidhofen",
+     "rings": [],
+     "s": 89.309
+    },
+    {
+     "type": "tape",
+     "text": "ÜBER 100 JAHRE",
+     "color": "white",
+     "px": 67,
+     "x": 400,
+     "y": 500,
+     "align": "center",
+     "rot": -1.54,
+     "s": 88.539
+    },
+    {
+     "type": "tape",
+     "text": "ungelöst",
+     "color": "red",
+     "px": 62,
+     "x": 986.0,
+     "y": 676.7,
+     "align": "right",
+     "rot": 2.51,
+     "s": 90.981
+    }
+   ],
+   "credit": "Foto: Kililuki / CC0 · Benutzer:Tegernbach / CC BY-SA 3.0",
+   "edit": "pair"
+  },
+  {
+   "s": 92.006,
+   "e": 93.592,
+   "scene": 26,
+   "head": {
+    "kicker": "AKTE 1922",
+    "title": "Hinterkaifeck",
+    "mode": "top",
+    "from": "top",
+    "s": 92.006
+   },
+   "items": [
+    {
+     "type": "photo",
+     "src": "crime/5/img/stairs.jpg",
+     "w": 1050,
+     "h": 1400,
+     "box": [
+      0,
+      0,
+      1080,
+      1920
+     ],
+     "ai": false,
+     "rot": 0,
+     "credit": "ThruTheseLines / CC BY 2.0",
+     "bleed": true,
+     "depth": "crime/5/img/stairs.depth.jpg",
+     "view": [
+      0.125,
+      0.0,
+      0.875,
+      1.0
+     ],
+     "drift": 0.1,
+     "label": "Dachbodentreppe (Symbolbild)",
+     "rings": [],
+     "s": 92.006
+    },
+    {
+     "type": "tape",
+     "text": "Wer war auf dem Dachboden?",
+     "color": "red",
+     "px": 58,
+     "x": 540,
+     "y": 1240,
+     "align": "center",
+     "rot": 1.2,
+     "s": 92.187
+    }
+   ],
+   "hush": true,
+   "credit": "Foto: ThruTheseLines / CC BY 2.0",
+   "edit": "question"
+  },
+  {
+   "s": 93.592,
+   "e": 95.41,
+   "scene": 27,
+   "head": {
+    "kicker": "AKTE 1922",
+    "title": "Hinterkaifeck",
+    "mode": "top",
+    "from": "top",
+    "s": 93.592
+   },
+   "items": [
+    {
+     "type": "photo",
+     "src": "crime/5/img/cows.jpg",
+     "w": 1320,
+     "h": 2000,
+     "box": [
+      0,
+      0,
+      1080,
+      1920
+     ],
+     "ai": false,
+     "rot": 0,
+     "credit": "Stiftung Domäne Dahlem - Estate and Museum / CC BY-SA 4.0",
+     "bleed": true,
+     "depth": "crime/5/img/cows.depth.jpg",
+     "view": [
+      0.1,
+      0.06133,
+      0.9,
+      1.0
+     ],
+     "drift": 0.1,
+     "label": "Kuhstall (Symbolbild)",
+     "rings": [],
+     "s": 93.592
+    },
+    {
+     "type": "tape",
+     "text": "Wer versorgte das Vieh?",
+     "color": "red",
+     "px": 58,
+     "x": 540,
+     "y": 1240,
+     "align": "center",
+     "rot": 1.63,
+     "s": 93.712
+    }
+   ],
+   "hush": true,
+   "credit": "Foto: Stiftung Domäne Dahlem - Estate and Museum / CC BY-SA 4.0",
+   "edit": "figure"
+  },
+  {
+   "s": 95.41,
+   "e": 99.726,
+   "scene": 28,
+   "head": {
+    "kicker": "AKTE 1922",
+    "title": "Hinterkaifeck",
+    "mode": "top",
+    "from": "top",
+    "s": 95.41
+   },
+   "items": [
+    {
+     "type": "photo",
+     "src": "crime/5/img/print.jpg",
+     "w": 1920,
+     "h": 1280,
+     "box": [
+      80.0,
+      404.3,
+      430,
+      286.7
+     ],
+     "ai": false,
+     "rot": -1.21,
+     "credit": "Kritzolina / CC BY-SA 4.0",
+     "view": [
+      0.0,
+      0.01735,
+      1.0,
+      0.98265
+     ],
+     "drift": 0.1,
+     "rings": [],
+     "s": 95.41
+    },
+    {
+     "type": "photo",
+     "src": "crime/5/img/attic.jpg",
+     "w": 1920,
+     "h": 1440,
+     "box": [
+      570.0,
+      419.4,
+      430,
+      322.5
+     ],
+     "ai": false,
+     "rot": 1.39,
+     "credit": "Wikitarisch / CC BY 4.0",
+     "view": [
+      0.0,
+      0.01161,
+      1.0,
+      0.98839
+     ],
+     "drift": 0.1,
+     "rings": [],
+     "s": 95.41
+    },
+    {
+     "type": "photo",
+     "src": "crime/5/img/haue3.jpg",
+     "w": 1335,
+     "h": 2000,
+     "box": [
+      85.0,
+      776.1,
+      430,
+      289.9
+     ],
+     "ai": false,
+     "rot": -2.17,
+     "credit": "Burkhard Mücke / CC BY-SA 4.0",
+     "view": [
+      0.0,
+      0.00756,
+      1.0,
+      0.44244
+     ],
+     "drift": 0.1,
+     "rings": [],
+     "s": 95.41
+    },
+    {
+     "type": "photo",
+     "src": "crime/5/img/cow.jpg",
+     "w": 1320,
+     "h": 2000,
+     "box": [
+      565.0,
+      791.1,
+      430,
+      325.8
+     ],
+     "ai": false,
+     "rot": 1.68,
+     "credit": "Stiftung Domäne Dahlem - Estate and Museum / CC BY-SA 4.0",
+     "view": [
+      0.0,
+      0.45554,
+      1.0,
+      0.94446
+     ],
+     "drift": 0.1,
+     "rings": [],
+     "s": 95.41
+    },
+    {
+     "type": "card",
+     "style": "paper",
+     "box": [
+      180.0,
+      1080.0,
+      720,
+      370
+     ],
+     "rot": 0.76,
+     "head": "TÄTER",
+     "rows": [
+      {
+       "l": "Name:",
+       "r": "???",
+       "s": 95.547,
+       "color": "red"
+      }
+     ],
+     "tab": "",
+     "corner": "",
+     "note": null,
+     "stamp": null,
+     "s": 95.41
+    },
+    {
+     "type": "tape",
+     "text": "Schreib es in die Kommentare.",
+     "color": "yellow",
+     "px": 66,
+     "x": 540.0,
+     "y": 1020.6,
+     "align": "center",
+     "rot": -0.9,
+     "s": 95.953
+    },
+    {
+     "type": "string",
+     "a": [
+      295.0,
+      430.3
+     ],
+     "b": [
+      785.0,
+      445.4
+     ],
+     "s": 95.41
+    },
+    {
+     "type": "string",
+     "a": [
+      785.0,
+      445.4
+     ],
+     "b": [
+      780.0,
+      817.1
+     ],
+     "s": 95.41
+    },
+    {
+     "type": "string",
+     "a": [
+      780.0,
+      817.1
+     ],
+     "b": [
+      300.0,
+      802.1
+     ],
+     "s": 95.41
+    }
+   ],
+   "credit": "Foto: Kritzolina / CC BY-SA 4.0 · Wikitarisch / CC BY 4.0 · Burkhard Mücke / CC BY-SA 4.0 · Stiftung Domäne Dahlem - Estate and Museum / CC BY-SA 4.0",
+   "edit": "ending"
+  }
+ ],
+ "subs": [
+  {
+   "s": 0.22,
+   "e": 2.14,
+   "text": "Ein Bauer findet Fußspuren im Schnee.",
+   "line": 1
+  },
+  {
+   "s": 2.14,
+   "e": 3.4,
+   "text": "Sie führen zu seinem Hof,",
+   "line": 1
+  },
+  {
+   "s": 3.4,
+   "e": 4.679,
+   "text": "aber nicht wieder weg.",
+   "line": 1
+  },
+  {
+   "s": 4.679,
+   "e": 6.359,
+   "text": "Wenige Tage später sind alle",
+   "line": 2
+  },
+  {
+   "s": 6.359,
+   "e": 8.112,
+   "text": "sechs Menschen auf dem Hof tot.",
+   "line": 2
+  },
+  {
+   "s": 8.112,
+   "e": 9.7,
+   "text": "Das ist Hinterkaifeck, Deutschlands",
+   "line": 3
+  },
+  {
+   "s": 9.7,
+   "e": 11.99,
+   "text": "bekanntester ungelöster Mordfall.",
+   "line": 3
+  },
+  {
+   "s": 11.99,
+   "e": 13.87,
+   "text": "Ein einsamer Hof bei Schrobenhausen",
+   "line": 4
+  },
+  {
+   "s": 13.87,
+   "e": 17.381,
+   "text": "in Oberbayern, im Frühjahr 1922.",
+   "line": 4
+  },
+  {
+   "s": 17.381,
+   "e": 18.641,
+   "text": "Hier lebte der Bauer Andreas",
+   "line": 5
+  },
+  {
+   "s": 18.641,
+   "e": 20.8,
+   "text": "Gruber mit seiner Frau Cäzilia.",
+   "line": 5
+  },
+  {
+   "s": 20.8,
+   "e": 22.372,
+   "text": "Dazu ihre verwitwete Tochter Viktoria",
+   "line": 6
+  },
+  {
+   "s": 22.372,
+   "e": 23.659,
+   "text": "und deren zwei Kinder,",
+   "line": 6
+  },
+  {
+   "s": 23.659,
+   "e": 25.259,
+   "text": "Cäzilia und Josef.",
+   "line": 6
+  },
+  {
+   "s": 25.259,
+   "e": 26.979,
+   "text": "Ende März erzählte Andreas Gruber",
+   "line": 7
+  },
+  {
+   "s": 26.979,
+   "e": 29.024,
+   "text": "den Nachbarn von seltsamen Dingen.",
+   "line": 7
+  },
+  {
+   "s": 29.024,
+   "e": 31.004,
+   "text": "Spuren im Schnee, die zum Hof führten,",
+   "line": 8
+  },
+  {
+   "s": 31.004,
+   "e": 32.175,
+   "text": "aber nicht zurück.",
+   "line": 8
+  },
+  {
+   "s": 32.175,
+   "e": 33.595,
+   "text": "Ein Hausschlüssel war verschwunden.",
+   "line": 9
+  },
+  {
+   "s": 33.595,
+   "e": 35.214,
+   "text": "Und auf dem Dachboden hörte",
+   "line": 9
+  },
+  {
+   "s": 35.214,
+   "e": 36.149,
+   "text": "er Schritte.",
+   "line": 9
+  },
+  {
+   "s": 36.149,
+   "e": 37.065,
+   "text": "Die frühere Magd hatte",
+   "line": 10
+  },
+  {
+   "s": 37.065,
+   "e": 38.653,
+   "text": "den Hof Monate zuvor verlassen.",
+   "line": 10
+  },
+  {
+   "s": 38.653,
+   "e": 40.413,
+   "text": "Sie sagte, dort spuke es.",
+   "line": 10
+  },
+  {
+   "s": 40.413,
+   "e": 44.29,
+   "text": "Am 31. März 1922 kam eine neue Magd,",
+   "line": 11
+  },
+  {
+   "s": 44.29,
+   "e": 45.889,
+   "text": "Maria Baumgartner.",
+   "line": 11
+  },
+  {
+   "s": 45.889,
+   "e": 47.169,
+   "text": "Es war ihr erster Tag auf dem Hof.",
+   "line": 12
+  },
+  {
+   "s": 47.169,
+   "e": 48.513,
+   "text": "Und ihr letzter.",
+   "line": 12
+  },
+  {
+   "s": 48.513,
+   "e": 49.113,
+   "text": "In dieser Nacht",
+   "line": 13
+  },
+  {
+   "s": 49.113,
+   "e": 51.377,
+   "text": "wurden alle sechs Menschen getötet.",
+   "line": 13
+  },
+  {
+   "s": 51.377,
+   "e": 53.097,
+   "text": "Als Tatwaffe gilt eine Reuthaue,",
+   "line": 14
+  },
+  {
+   "s": 53.097,
+   "e": 54.168,
+   "text": "eine Art Hacke.",
+   "line": 14
+  },
+  {
+   "s": 54.168,
+   "e": 55.848,
+   "text": "Das Unheimlichste: Der Täter",
+   "line": 15
+  },
+  {
+   "s": 55.848,
+   "e": 57.746,
+   "text": "verschwand offenbar nicht sofort.",
+   "line": 15
+  },
+  {
+   "s": 57.746,
+   "e": 59.426,
+   "text": "In den folgenden Tagen versorgte",
+   "line": 16
+  },
+  {
+   "s": 59.426,
+   "e": 60.937,
+   "text": "jemand weiter das Vieh.",
+   "line": 16
+  },
+  {
+   "s": 60.937,
+   "e": 62.077,
+   "text": "Erst nach vier Tagen fanden",
+   "line": 17
+  },
+  {
+   "s": 62.077,
+   "e": 63.697,
+   "text": "Nachbarn die Toten. Vier lagen",
+   "line": 17
+  },
+  {
+   "s": 63.697,
+   "e": 65.637,
+   "text": "in der Scheune, zwei im Haus.",
+   "line": 17
+  },
+  {
+   "s": 65.637,
+   "e": 66.677,
+   "text": "Dutzende Menschen gerieten",
+   "line": 18
+  },
+  {
+   "s": 66.677,
+   "e": 68.357,
+   "text": "unter Verdacht, doch keinem wurde",
+   "line": 18
+  },
+  {
+   "s": 68.357,
+   "e": 69.961,
+   "text": "die Tat nachgewiesen.",
+   "line": 18
+  },
+  {
+   "s": 69.961,
+   "e": 71.361,
+   "text": "Die Reuthaue tauchte erst ein Jahr",
+   "line": 19
+  },
+  {
+   "s": 71.361,
+   "e": 73.521,
+   "text": "später auf, beim Abriss des Hofes,",
+   "line": 19
+  },
+  {
+   "s": 73.521,
+   "e": 75.098,
+   "text": "versteckt im Dachboden.",
+   "line": 19
+  },
+  {
+   "s": 75.098,
+   "e": 77.638,
+   "text": "1955 wurden die Ermittlungen",
+   "line": 20
+  },
+  {
+   "s": 77.638,
+   "e": 78.773,
+   "text": "eingestellt.",
+   "line": 20
+  },
+  {
+   "s": 78.773,
+   "e": 81.493,
+   "text": "2007 rollten angehende Kriminalbeamte",
+   "line": 21
+  },
+  {
+   "s": 81.493,
+   "e": 83.231,
+   "text": "den Fall noch einmal auf.",
+   "line": 21
+  },
+  {
+   "s": 83.231,
+   "e": 85.171,
+   "text": "Sie glaubten, den Täter zu kennen,",
+   "line": 22
+  },
+  {
+   "s": 85.171,
+   "e": 86.571,
+   "text": "nannten aber keinen Namen,",
+   "line": 22
+  },
+  {
+   "s": 86.571,
+   "e": 88.392,
+   "text": "aus Rücksicht auf die Nachkommen.",
+   "line": 22
+  },
+  {
+   "s": 88.392,
+   "e": 89.79,
+   "text": "Über hundert Jahre später ist",
+   "line": 23
+  },
+  {
+   "s": 89.79,
+   "e": 92.046,
+   "text": "Hinterkaifeck noch immer ungelöst.",
+   "line": 23
+  },
+  {
+   "s": 92.046,
+   "e": 93.162,
+   "text": "Wer war auf dem Dachboden?",
+   "line": 24
+  },
+  {
+   "s": 93.162,
+   "e": 94.168,
+   "text": "Und wer versorgte",
+   "line": 24
+  },
+  {
+   "s": 94.168,
+   "e": 95.45,
+   "text": "nach der Tat das Vieh?",
+   "line": 24
+  },
+  {
+   "s": 95.45,
+   "e": 97.176,
+   "text": "Was denkst du?",
+   "line": 25
+  }
+ ],
+ "voice": [
+  {
+   "s": 0.3,
+   "src": "crime/5/voice/line_01.mp3"
+  },
+  {
+   "s": 4.759,
+   "src": "crime/5/voice/line_02.mp3"
+  },
+  {
+   "s": 8.192,
+   "src": "crime/5/voice/line_03.mp3"
+  },
+  {
+   "s": 12.07,
+   "src": "crime/5/voice/line_04.mp3"
+  },
+  {
+   "s": 17.461,
+   "src": "crime/5/voice/line_05.mp3"
+  },
+  {
+   "s": 20.88,
+   "src": "crime/5/voice/line_06.mp3"
+  },
+  {
+   "s": 25.339,
+   "src": "crime/5/voice/line_07.mp3"
+  },
+  {
+   "s": 29.104,
+   "src": "crime/5/voice/line_08.mp3"
+  },
+  {
+   "s": 32.255,
+   "src": "crime/5/voice/line_09.mp3"
+  },
+  {
+   "s": 36.229,
+   "src": "crime/5/voice/line_10.mp3"
+  },
+  {
+   "s": 40.493,
+   "src": "crime/5/voice/line_11.mp3"
+  },
+  {
+   "s": 45.969,
+   "src": "crime/5/voice/line_12.mp3"
+  },
+  {
+   "s": 48.593,
+   "src": "crime/5/voice/line_13.mp3"
+  },
+  {
+   "s": 51.457,
+   "src": "crime/5/voice/line_14.mp3"
+  },
+  {
+   "s": 54.248,
+   "src": "crime/5/voice/line_15.mp3"
+  },
+  {
+   "s": 57.826,
+   "src": "crime/5/voice/line_16.mp3"
+  },
+  {
+   "s": 61.017,
+   "src": "crime/5/voice/line_17.mp3"
+  },
+  {
+   "s": 65.717,
+   "src": "crime/5/voice/line_18.mp3"
+  },
+  {
+   "s": 70.041,
+   "src": "crime/5/voice/line_19.mp3"
+  },
+  {
+   "s": 75.178,
+   "src": "crime/5/voice/line_20.mp3"
+  },
+  {
+   "s": 78.853,
+   "src": "crime/5/voice/line_21.mp3"
+  },
+  {
+   "s": 83.311,
+   "src": "crime/5/voice/line_22.mp3"
+  },
+  {
+   "s": 88.472,
+   "src": "crime/5/voice/line_23.mp3"
+  },
+  {
+   "s": 92.126,
+   "src": "crime/5/voice/line_24.mp3"
+  },
+  {
+   "s": 95.53,
+   "src": "crime/5/voice/line_25.mp3"
+  }
+ ],
+ "music": null,
+ "musicVolume": 0.14,
+ "fonts": [
+  {
+   "family": "Source Sans 3 Variable",
+   "file": "crime/fonts/source-sans-3-latin-wght-normal.woff2",
+   "range": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD",
+   "weight": "200 900",
+   "style": "normal"
+  },
+  {
+   "family": "Courier Prime",
+   "file": "crime/fonts/courier-prime-latin-400-normal.woff2",
+   "range": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD",
+   "weight": "400",
+   "style": "normal"
+  },
+  {
+   "family": "Courier Prime",
+   "file": "crime/fonts/courier-prime-latin-700-normal.woff2",
+   "range": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD",
+   "weight": "700",
+   "style": "normal"
+  },
+  {
+   "family": "Merriweather",
+   "file": "crime/fonts/merriweather-latin-700-normal.woff2",
+   "range": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD",
+   "weight": "700",
+   "style": "normal"
+  },
+  {
+   "family": "Merriweather",
+   "file": "crime/fonts/merriweather-latin-700-italic.woff2",
+   "range": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD",
+   "weight": "700",
+   "style": "italic"
+  },
+  {
+   "family": "Patrick Hand",
+   "file": "crime/fonts/patrick-hand-latin-400-normal.woff2",
+   "range": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD",
+   "weight": "400",
+   "style": "normal"
+  }
+ ],
+ "fx": {
+  "depth": true,
+  "blur": true,
+  "grain": 0.1
+ },
+ "sfx": "crime/5/sfx.wav",
+ "sfxVolume": 1.0
+}

@@ -1,0 +1,1029 @@
+{
+ "pictures": [
+  {
+   "name": "farm",
+   "src": "1/1-1.jpg",
+   "title": "Hinterkaifeck-Hof.jpg",
+   "artist": "Andreas Biegleder",
+   "date": "1922",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Hinterkaifeck-Hof.jpg",
+   "ai": false
+  },
+  {
+   "name": "plots",
+   "src": "1/2-6.jpg",
+   "title": "Hinterkaifeck Flurkarte nach 1870.jpg",
+   "artist": "Königlich Bayerisches Vermessungsamt",
+   "date": "after 1870",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Hinterkaifeck_Flurkarte_nach_1870.jpg",
+   "ai": false
+  },
+  {
+   "name": "sterbe",
+   "src": "2/1-4.jpg",
+   "title": "Sterbebildchen der sechs Ermordeten.jpg",
+   "artist": "Burkhard Mücke",
+   "date": "2026-03-27 11:17:27",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Sterbebildchen_der_sechs_Ermordeten.jpg",
+   "ai": false
+  },
+  {
+   "name": "poster",
+   "src": "2/1-2.jpg",
+   "title": "Plakat mit Belohnung von 100 000 Mark.jpg",
+   "artist": "Burkhard Mücke",
+   "date": "2026-03-27 11:19:28",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Plakat_mit_Belohnung_von_100_000_Mark.jpg",
+   "ai": false
+  },
+  {
+   "name": "farm2",
+   "src": "1/3-1.jpg",
+   "title": "Photo - Hinterkaifeck.jpg",
+   "artist": "Unknown authorUnknown author",
+   "date": "-",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Photo_-_Hinterkaifeck.jpg",
+   "ai": false
+  },
+  {
+   "name": "map",
+   "src": "1/16-1.jpg",
+   "title": "Germany adm location map.svg",
+   "artist": "NordNordWest",
+   "date": "2014-09-15",
+   "license": "CC BY-SA 3.0 de",
+   "page": "https://commons.wikimedia.org/wiki/File:Germany_adm_location_map.svg",
+   "ai": false
+  },
+  {
+   "name": "tree",
+   "src": "2/1-10.jpg",
+   "title": "Stammbaum der Familie Gruber.jpg",
+   "artist": "Burkhard Mücke",
+   "date": "2026-03-27 11:22:57",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Stammbaum_der_Familie_Gruber.jpg",
+   "ai": false
+  },
+  {
+   "name": "stube",
+   "src": "2/13-4.jpg",
+   "title": "Bauernstube",
+   "artist": "arne.list",
+   "date": "",
+   "license": "CC BY-SA 2.0",
+   "page": "https://www.flickr.com/photos/21914065@N05/3188280237",
+   "ai": false
+  },
+  {
+   "name": "trail",
+   "src": "2/11-2.jpg",
+   "title": "Footprints on Snow",
+   "artist": "espinr",
+   "date": "",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/85898981@N00/12943716035",
+   "ai": false
+  },
+  {
+   "name": "key",
+   "src": "1/14-4.jpg",
+   "title": "Key 3",
+   "artist": "~Brenda-Starr~",
+   "date": "",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/37753256@N08/3509344402",
+   "ai": false
+  },
+  {
+   "name": "attic",
+   "src": "2/5-3.jpg",
+   "title": "Kirche Ritschenhausen Dachboden (1).jpg",
+   "artist": "Wikitarisch",
+   "date": "2024-05-15 17:33:58",
+   "license": "CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Kirche_Ritschenhausen_Dachboden_(1).jpg",
+   "ai": false
+  },
+  {
+   "name": "door",
+   "src": "2/6-6.jpg",
+   "title": "NMP 1780s House Interior Attic stairs doorway",
+   "artist": "Infrogmation",
+   "date": "",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/29350288@N06/6711520483",
+   "ai": false
+  },
+  {
+   "name": "track",
+   "src": "1/10-8.jpg",
+   "title": "Farm track across snowy field - geograph.org.uk - 2201602.jpg",
+   "artist": "Peter Barr",
+   "date": "2010-12-18",
+   "license": "CC BY-SA 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Farm_track_across_snowy_field_-_geograph.org.uk_-_2201602.jpg",
+   "ai": false
+  },
+  {
+   "name": "memo",
+   "src": "1/2-7.jpg",
+   "title": "Hinterkaifeck Inschrift.jpg",
+   "artist": "Christian Greller from Regenstauf, Germany",
+   "date": "2007-01-16 17:25",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Hinterkaifeck_Inschrift.jpg",
+   "ai": false
+  },
+  {
+   "name": "haue",
+   "src": "2/1-3.jpg",
+   "title": "Reuthaue als mutmaßliche Mordwaffe 2.jpg",
+   "artist": "Burkhard Mücke",
+   "date": "2026-03-27 11:25:41",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Reuthaue_als_mutma%C3%9Fliche_Mordwaffe_2.jpg",
+   "ai": false
+  },
+  {
+   "name": "stall",
+   "src": "2/9-6.jpg",
+   "title": "Wittgendorf, Hof Hartmann, Kuhstall",
+   "artist": "Möbius, Walter (Herstellung) (Fotograf)",
+   "date": "",
+   "license": "CC BY-SA 4.0",
+   "page": "https://www.europeana.eu/item/463/item_ZSWYDXC2RGCW33EK3JDIQY73HGTNRLBU",
+   "ai": false
+  },
+  {
+   "name": "stadel",
+   "src": "1/2-4.jpg",
+   "title": "Tatortfotos zu Mord in Hinterkaifeck ,.jpg",
+   "artist": "Burkhard Mücke",
+   "date": "2026-03-27 11:16:59",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Tatortfotos_zu_Mord_in_Hinterkaifeck_,.jpg",
+   "ai": false
+  },
+  {
+   "name": "aussage",
+   "src": "2/1-6.jpg",
+   "title": "Aussage von Josef Brummer über Karl Gabriels Tod.jpg",
+   "artist": "Burkhard Mücke",
+   "date": "2026-03-27 11:21:19",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Aussage_von_Josef_Brummer_%C3%BCber_Karl_Gabriels_Tod.jpg",
+   "ai": false
+  },
+  {
+   "name": "haue1",
+   "src": "2/1-8.jpg",
+   "title": "Reuthaue als mutmaßliche Mordwaffe 1.jpg",
+   "artist": "Burkhard Mücke",
+   "date": "2026-03-27 11:25:30",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Reuthaue_als_mutma%C3%9Fliche_Mordwaffe_1.jpg",
+   "ai": false
+  },
+  {
+   "name": "attic2",
+   "src": "2/4-1.jpg",
+   "title": "Chorzów Siemianowicka 46 attic 2020.jpg",
+   "artist": "Adrian Tync",
+   "date": "2020-09-21 08:44:39",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Chorz%C3%B3w_Siemianowicka_46_attic_2020.jpg",
+   "ai": false
+  },
+  {
+   "name": "doc1",
+   "src": "1/1-3.jpg",
+   "title": "Ausstellung zu Mord in Hinterkaifeck 15.jpg",
+   "artist": "Burkhard Mücke",
+   "date": "2026-03-27 11:20:55",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Ausstellung_zu_Mord_in_Hinterkaifeck_15.jpg",
+   "ai": false
+  },
+  {
+   "name": "doc2",
+   "src": "1/1-7.jpg",
+   "title": "Ausstellung zu Mord in Hinterkaifeck 11.jpg",
+   "artist": "Burkhard Mücke",
+   "date": "2026-03-27 11:17:15",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Ausstellung_zu_Mord_in_Hinterkaifeck_11.jpg",
+   "ai": false
+  },
+  {
+   "name": "mahnmal",
+   "src": "2/1-12.jpg",
+   "title": "Hinterkaifeck1.jpg",
+   "artist": "Kililuki",
+   "date": "27 April 2025, 13:01:50 (according to Exif data)",
+   "license": "CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Hinterkaifeck1.jpg",
+   "ai": false
+  },
+  {
+   "name": "grab",
+   "src": "2/1-11.jpg",
+   "title": "Hinterkaifeck.jpg",
+   "artist": "Benutzer:Tegernbach",
+   "date": "2006-06",
+   "license": "CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Hinterkaifeck.jpg",
+   "ai": false
+  },
+  {
+   "name": "stairs",
+   "src": "2/6-2.jpg",
+   "title": "Attic stairs, Talbot House (TOC H)",
+   "artist": "ThruTheseLines",
+   "date": "",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/62811324@N02/6860982561",
+   "ai": false
+  },
+  {
+   "name": "cows",
+   "src": "2/9-1.jpg",
+   "title": "Kuhstall",
+   "artist": "Stiftung Domäne Dahlem - Estate and Museum",
+   "date": "",
+   "license": "CC BY-SA 4.0",
+   "page": "https://www.europeana.eu/item/1569/item_AUQAY5JP55MBOF5OR37CDXI4TJZ25CKG",
+   "ai": false
+  },
+  {
+   "name": "print",
+   "src": "1/9-3.jpg",
+   "title": "Footprints in the snow, Munich 2021 06.jpg",
+   "artist": "Kritzolina",
+   "date": "Taken on 17 January 2021, 17:02:41",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Footprints_in_the_snow,_Munich_2021_06.jpg",
+   "ai": false
+  },
+  {
+   "name": "haue3",
+   "src": "2/1-9.jpg",
+   "title": "Reuthaue als mutmaßliche Mordwaffe 3.jpg",
+   "artist": "Burkhard Mücke",
+   "date": "2026-03-27 11:20:09",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Reuthaue_als_mutma%C3%9Fliche_Mordwaffe_3.jpg",
+   "ai": false
+  },
+  {
+   "name": "cow",
+   "src": "2/9-2.jpg",
+   "title": "Kuhstall",
+   "artist": "Stiftung Domäne Dahlem - Estate and Museum",
+   "date": "",
+   "license": "CC BY-SA 4.0",
+   "page": "https://www.europeana.eu/item/1569/item_HC2JM5J6L73432B3AKPZ3NDJB5EJANMW",
+   "ai": false
+  }
+ ],
+ "scenes": [
+  {
+   "scene": 1,
+   "start": 0.0,
+   "end": 4.639,
+   "said": [
+    "Ein Bauer findet Fußspuren im Schnee.",
+    "Sie führen zu seinem Hof,",
+    "aber nicht wieder weg."
+   ],
+   "edit": "hook",
+   "head": "Hinterkaifeck",
+   "items": [
+    {
+     "type": "photo",
+     "image": "farm.jpg",
+     "ai": false
+    },
+    {
+     "type": "photo",
+     "image": "plots.jpg",
+     "ai": false
+    },
+    {
+     "type": "tape",
+     "text": "Wer war im Haus?"
+    },
+    {
+     "type": "tape",
+     "text": "HINEIN – NICHT HERAUS"
+    }
+   ]
+  },
+  {
+   "scene": 2,
+   "start": 4.639,
+   "end": 8.072,
+   "said": [
+    "Wenige Tage später sind alle",
+    "sechs Menschen auf dem Hof tot."
+   ],
+   "edit": "place",
+   "head": "Hinterkaifeck",
+   "items": [
+    {
+     "type": "photo",
+     "image": "sterbe.jpg",
+     "ai": false
+    },
+    {
+     "type": "tape",
+     "text": "6 TOTE"
+    }
+   ]
+  },
+  {
+   "scene": 3,
+   "start": 8.072,
+   "end": 11.95,
+   "said": [
+    "Das ist Hinterkaifeck, Deutschlands",
+    "bekanntester ungelöster Mordfall."
+   ],
+   "edit": "where",
+   "head": "Hinterkaifeck",
+   "items": [
+    {
+     "type": "card"
+    },
+    {
+     "type": "photo",
+     "image": "poster.jpg",
+     "ai": false
+    },
+    {
+     "type": "tape",
+     "text": "bekanntester Fall"
+    },
+    {
+     "type": "tape",
+     "text": "ungelöst"
+    }
+   ]
+  },
+  {
+   "scene": 4,
+   "start": 11.95,
+   "end": 13.1,
+   "said": [
+    "Ein einsamer Hof bei Schrobenhausen"
+   ],
+   "edit": "place",
+   "head": "Hinterkaifeck",
+   "items": [
+    {
+     "type": "photo",
+     "image": "farm2.jpg",
+     "ai": false
+    },
+    {
+     "type": "tape",
+     "text": "ein einsamer Hof"
+    }
+   ]
+  },
+  {
+   "scene": 5,
+   "start": 13.1,
+   "end": 17.341,
+   "said": [
+    "in Oberbayern, im Frühjahr 1922."
+   ],
+   "edit": "detail",
+   "head": "Hinterkaifeck",
+   "items": [
+    {
+     "type": "photo",
+     "image": "map.jpg",
+     "ai": false
+    },
+    {
+     "type": "tape",
+     "text": "Frühjahr 1922"
+    }
+   ]
+  },
+  {
+   "scene": 6,
+   "start": 17.341,
+   "end": 20.76,
+   "said": [
+    "Hier lebte der Bauer Andreas",
+    "Gruber mit seiner Frau Cäzilia."
+   ],
+   "edit": "who",
+   "head": "Hinterkaifeck",
+   "items": [
+    {
+     "type": "card"
+    }
+   ]
+  },
+  {
+   "scene": 7,
+   "start": 20.76,
+   "end": 25.219,
+   "said": [
+    "Dazu ihre verwitwete Tochter Viktoria",
+    "und deren zwei Kinder,",
+    "Cäzilia und Josef."
+   ],
+   "edit": "detail",
+   "head": "Hinterkaifeck",
+   "items": [
+    {
+     "type": "photo",
+     "image": "tree.jpg",
+     "ai": false
+    },
+    {
+     "type": "tape",
+     "text": "Tochter Viktoria"
+    },
+    {
+     "type": "tape",
+     "text": "Cäzilia und Josef"
+    }
+   ]
+  },
+  {
+   "scene": 8,
+   "start": 25.219,
+   "end": 28.984,
+   "said": [
+    "Ende März erzählte Andreas Gruber",
+    "den Nachbarn von seltsamen Dingen."
+   ],
+   "edit": "place",
+   "head": "Hinterkaifeck",
+   "items": [
+    {
+     "type": "photo",
+     "image": "stube.jpg",
+     "ai": false
+    },
+    {
+     "type": "tape",
+     "text": "ENDE MÄRZ"
+    },
+    {
+     "type": "tape",
+     "text": "seltsame Dinge"
+    }
+   ]
+  },
+  {
+   "scene": 9,
+   "start": 28.984,
+   "end": 32.135,
+   "said": [
+    "Spuren im Schnee, die zum Hof führten,",
+    "aber nicht zurück."
+   ],
+   "edit": "pair",
+   "head": "Hinterkaifeck",
+   "items": [
+    {
+     "type": "photo",
+     "image": "trail.jpg",
+     "ai": false
+    },
+    {
+     "type": "photo",
+     "image": "plots.jpg",
+     "ai": false
+    },
+    {
+     "type": "tape",
+     "text": "Spuren im Schnee"
+    },
+    {
+     "type": "tape",
+     "text": "ZUM HOF"
+    },
+    {
+     "type": "tape",
+     "text": "nicht zurück"
+    }
+   ]
+  },
+  {
+   "scene": 10,
+   "start": 32.135,
+   "end": 34.065,
+   "said": [
+    "Ein Hausschlüssel war verschwunden.",
+    "Und auf dem Dachboden hörte"
+   ],
+   "edit": "object",
+   "head": "Hinterkaifeck",
+   "items": [
+    {
+     "type": "sticker",
+     "image": "key.png",
+     "ai": false
+    },
+    {
+     "type": "tape",
+     "text": "Symbolbild"
+    },
+    {
+     "type": "tape",
+     "text": "Hausschlüssel weg"
+    }
+   ]
+  },
+  {
+   "scene": 11,
+   "start": 34.065,
+   "end": 36.109,
+   "said": [
+    "er Schritte."
+   ],
+   "edit": "detail",
+   "head": "Hinterkaifeck",
+   "items": [
+    {
+     "type": "photo",
+     "image": "attic.jpg",
+     "ai": false
+    },
+    {
+     "type": "tape",
+     "text": "AUF DEM DACHBODEN"
+    },
+    {
+     "type": "tape",
+     "text": "Schritte"
+    }
+   ]
+  },
+  {
+   "scene": 12,
+   "start": 36.109,
+   "end": 40.373,
+   "said": [
+    "Die frühere Magd hatte",
+    "den Hof Monate zuvor verlassen.",
+    "Sie sagte, dort spuke es."
+   ],
+   "edit": "figure",
+   "head": "Hinterkaifeck",
+   "items": [
+    {
+     "type": "photo",
+     "image": "door.jpg",
+     "ai": false
+    },
+    {
+     "type": "tape",
+     "text": "DIE FRÜHERE MAGD"
+    },
+    {
+     "type": "tape",
+     "text": "ging Monate zuvor"
+    },
+    {
+     "type": "tape",
+     "text": "„Dort spukt es“"
+    }
+   ]
+  },
+  {
+   "scene": 13,
+   "start": 40.373,
+   "end": 45.849,
+   "said": [
+    "Am 31. März 1922 kam eine neue Magd,",
+    "Maria Baumgartner."
+   ],
+   "edit": "timeline",
+   "head": "Hinterkaifeck",
+   "items": [
+    {
+     "type": "photo",
+     "image": "track.jpg",
+     "ai": false
+    },
+    {
+     "type": "card"
+    }
+   ]
+  },
+  {
+   "scene": 14,
+   "start": 45.849,
+   "end": 48.473,
+   "said": [
+    "Es war ihr erster Tag auf dem Hof.",
+    "Und ihr letzter."
+   ],
+   "edit": "detail",
+   "head": "Hinterkaifeck",
+   "items": [
+    {
+     "type": "photo",
+     "image": "sterbe_m.jpg",
+     "ai": false
+    },
+    {
+     "type": "tape",
+     "text": "ERSTER TAG"
+    },
+    {
+     "type": "tape",
+     "text": "und ihr letzter"
+    }
+   ]
+  },
+  {
+   "scene": 15,
+   "start": 48.473,
+   "end": 51.337,
+   "said": [
+    "In dieser Nacht",
+    "wurden alle sechs Menschen getötet."
+   ],
+   "edit": "place",
+   "head": "Hinterkaifeck",
+   "items": [
+    {
+     "type": "photo",
+     "image": "memo.jpg",
+     "ai": false
+    },
+    {
+     "type": "tape",
+     "text": "IN DIESER NACHT"
+    },
+    {
+     "type": "tape",
+     "text": "alle sechs getötet"
+    }
+   ]
+  },
+  {
+   "scene": 16,
+   "start": 51.337,
+   "end": 54.128,
+   "said": [
+    "Als Tatwaffe gilt eine Reuthaue,",
+    "eine Art Hacke."
+   ],
+   "edit": "detail",
+   "head": "Hinterkaifeck",
+   "items": [
+    {
+     "type": "photo",
+     "image": "haue.jpg",
+     "ai": false
+    },
+    {
+     "type": "tape",
+     "text": "GILT ALS TATWAFFE"
+    },
+    {
+     "type": "tape",
+     "text": "eine Art Hacke"
+    }
+   ]
+  },
+  {
+   "scene": 17,
+   "start": 54.128,
+   "end": 57.706,
+   "said": [
+    "Das Unheimlichste: Der Täter",
+    "verschwand offenbar nicht sofort."
+   ],
+   "edit": "statement",
+   "head": "Hinterkaifeck",
+   "items": [
+    {
+     "type": "tape",
+     "text": "Das Unheimlichste"
+    },
+    {
+     "type": "tape",
+     "text": "Der Täter blieb?"
+    }
+   ]
+  },
+  {
+   "scene": 18,
+   "start": 57.706,
+   "end": 60.897,
+   "said": [
+    "In den folgenden Tagen versorgte",
+    "jemand weiter das Vieh."
+   ],
+   "edit": "place",
+   "head": "Hinterkaifeck",
+   "items": [
+    {
+     "type": "photo",
+     "image": "stall.jpg",
+     "ai": false
+    },
+    {
+     "type": "tape",
+     "text": "TAGE NACH DER TAT"
+    },
+    {
+     "type": "tape",
+     "text": "jemand versorgt das Vieh"
+    }
+   ]
+  },
+  {
+   "scene": 19,
+   "start": 60.897,
+   "end": 65.597,
+   "said": [
+    "Erst nach vier Tagen fanden",
+    "Nachbarn die Toten. Vier lagen",
+    "in der Scheune, zwei im Haus."
+   ],
+   "edit": "number",
+   "head": "Hinterkaifeck",
+   "items": [
+    {
+     "type": "photo",
+     "image": "stadel.jpg",
+     "ai": false
+    },
+    {
+     "type": "stat"
+    }
+   ]
+  },
+  {
+   "scene": 20,
+   "start": 65.597,
+   "end": 69.921,
+   "said": [
+    "Dutzende Menschen gerieten",
+    "unter Verdacht, doch keinem wurde",
+    "die Tat nachgewiesen."
+   ],
+   "edit": "pair",
+   "head": "Hinterkaifeck",
+   "items": [
+    {
+     "type": "photo",
+     "image": "poster_b.jpg",
+     "ai": false
+    },
+    {
+     "type": "photo",
+     "image": "aussage.jpg",
+     "ai": false
+    },
+    {
+     "type": "tape",
+     "text": "Dutzende Verdächtige"
+    },
+    {
+     "type": "tape",
+     "text": "keinem nachgewiesen"
+    }
+   ]
+  },
+  {
+   "scene": 21,
+   "start": 69.921,
+   "end": 75.058,
+   "said": [
+    "Die Reuthaue tauchte erst ein Jahr",
+    "später auf, beim Abriss des Hofes,",
+    "versteckt im Dachboden."
+   ],
+   "edit": "fact",
+   "head": "Hinterkaifeck",
+   "items": [
+    {
+     "type": "photo",
+     "image": "haue1.jpg",
+     "ai": false
+    },
+    {
+     "type": "tape",
+     "text": "1 JAHR SPÄTER"
+    },
+    {
+     "type": "tape",
+     "text": "beim Abriss des Hofes"
+    },
+    {
+     "type": "photo",
+     "image": "attic2.jpg",
+     "ai": false
+    },
+    {
+     "type": "tape",
+     "text": "im Dachboden versteckt"
+    }
+   ]
+  },
+  {
+   "scene": 22,
+   "start": 75.058,
+   "end": 78.733,
+   "said": [
+    "1955 wurden die Ermittlungen",
+    "eingestellt."
+   ],
+   "edit": "timeline",
+   "head": "Hinterkaifeck",
+   "items": [
+    {
+     "type": "photo",
+     "image": "doc1.jpg",
+     "ai": false
+    },
+    {
+     "type": "card"
+    }
+   ]
+  },
+  {
+   "scene": 23,
+   "start": 78.733,
+   "end": 83.191,
+   "said": [
+    "2007 rollten angehende Kriminalbeamte",
+    "den Fall noch einmal auf."
+   ],
+   "edit": "detail",
+   "head": "Hinterkaifeck",
+   "items": [
+    {
+     "type": "photo",
+     "image": "doc2.jpg",
+     "ai": false
+    },
+    {
+     "type": "tape",
+     "text": "2007"
+    },
+    {
+     "type": "tape",
+     "text": "angehende Kriminalbeamte"
+    }
+   ]
+  },
+  {
+   "scene": 24,
+   "start": 83.191,
+   "end": 88.352,
+   "said": [
+    "Sie glaubten, den Täter zu kennen,",
+    "nannten aber keinen Namen,",
+    "aus Rücksicht auf die Nachkommen."
+   ],
+   "edit": "compare",
+   "head": "Hinterkaifeck",
+   "items": [
+    {
+     "type": "card"
+    }
+   ]
+  },
+  {
+   "scene": 25,
+   "start": 88.352,
+   "end": 92.006,
+   "said": [
+    "Über hundert Jahre später ist",
+    "Hinterkaifeck noch immer ungelöst."
+   ],
+   "edit": "pair",
+   "head": "Hinterkaifeck",
+   "items": [
+    {
+     "type": "photo",
+     "image": "mahnmal.jpg",
+     "ai": false
+    },
+    {
+     "type": "photo",
+     "image": "grab.jpg",
+     "ai": false
+    },
+    {
+     "type": "tape",
+     "text": "ÜBER 100 JAHRE"
+    },
+    {
+     "type": "tape",
+     "text": "ungelöst"
+    }
+   ]
+  },
+  {
+   "scene": 26,
+   "start": 92.006,
+   "end": 93.592,
+   "said": [
+    "Wer war auf dem Dachboden?",
+    "Und wer versorgte"
+   ],
+   "edit": "question",
+   "head": "Hinterkaifeck",
+   "items": [
+    {
+     "type": "photo",
+     "image": "stairs.jpg",
+     "ai": false
+    },
+    {
+     "type": "tape",
+     "text": "Wer war auf dem Dachboden?"
+    }
+   ]
+  },
+  {
+   "scene": 27,
+   "start": 93.592,
+   "end": 95.41,
+   "said": [
+    "nach der Tat das Vieh?"
+   ],
+   "edit": "figure",
+   "head": "Hinterkaifeck",
+   "items": [
+    {
+     "type": "photo",
+     "image": "cows.jpg",
+     "ai": false
+    },
+    {
+     "type": "tape",
+     "text": "Wer versorgte das Vieh?"
+    }
+   ]
+  },
+  {
+   "scene": 28,
+   "start": 95.41,
+   "end": 99.726,
+   "said": [
+    "Was denkst du?"
+   ],
+   "edit": "ending",
+   "head": "Hinterkaifeck",
+   "items": [
+    {
+     "type": "photo",
+     "image": "print.jpg",
+     "ai": false
+    },
+    {
+     "type": "photo",
+     "image": "attic.jpg",
+     "ai": false
+    },
+    {
+     "type": "photo",
+     "image": "haue3.jpg",
+     "ai": false
+    },
+    {
+     "type": "photo",
+     "image": "cow.jpg",
+     "ai": false
+    },
+    {
+     "type": "card"
+    },
+    {
+     "type": "tape",
+     "text": "Schreib es in die Kommentare."
+    },
+    {
+     "type": "string"
+    },
+    {
+     "type": "string"
+    },
+    {
+     "type": "string"
+    }
+   ]
+  }
+ ]
+}
